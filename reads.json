@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "reads": [
     {
       "id": "neapolitan-novels-mby",
@@ -561,6 +561,23 @@
       "cadence": "A poem a day, plus three candlelight meetings to discuss favourites",
       "access": "mixed",
       "notes": "Guite's anthology of a poem a day for Advent, Christmas and Epiphany."
+    },
+    {
+      "id": "cranford-bp",
+      "title": "Cranford",
+      "author": "Elizabeth Gaskell",
+      "lang": "English",
+      "translation": "",
+      "series": "Cozy in Cranford",
+      "host": "Beth TeVault",
+      "publication": "Bookish Pursuits",
+      "url": "https://substack.com/home/post/p-227196726",
+      "start": "2026-11-30",
+      "end": "2027-04-04",
+      "freq": "weekly",
+      "cadence": "One chapter a week, with each week starting on Monday",
+      "access": "free",
+      "notes": ""
     },
     {
       "id": "sister-of-the-angels-egbc",
