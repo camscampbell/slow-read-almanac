@@ -512,6 +512,23 @@
       "notes": "Each week brings a companion sheet with visuals and fillable printables to help with the text: a little like homework, but fun."
     },
     {
+      "id": "pride-prejudice-ft",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "lang": "English",
+      "translation": "",
+      "series": "The Pride & Prejudice slow read",
+      "host": "Emma Hemingford",
+      "publication": "Fictional Therapy",
+      "url": "https://fictionaltherapy.substack.com/p/introducing-the-pride-and-prejudice",
+      "start": "2026-11-20",
+      "end": "2026-12-25",
+      "freq": "weekly",
+      "cadence": "Six weeks, finishing on Christmas Day",
+      "access": "mixed",
+      "notes": "Each section is read through a different theme, such as friendship, perseverance or reputation. Runs alongside the new TV adaptation."
+    },
+    {
       "id": "crime-punishment-bbp",
       "title": "Crime and Punishment",
       "author": "Fyodor Dostoevsky",
