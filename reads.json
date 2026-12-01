@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "reads": [
     {
       "id": "neapolitan-novels-mby",
@@ -969,6 +969,23 @@
       "cadence": "About 700 words a day: five to ten minutes of reading",
       "access": "free",
       "notes": "Marks the novel's centenary in 2027. Ends on 5 May, a hundred years to the day since it was published."
+    },
+    {
+      "id": "five-strange-languages-bbp",
+      "title": "Five Strange Languages",
+      "author": "James Elkins",
+      "lang": "English",
+      "translation": "",
+      "series": "",
+      "host": "Lori Feathers",
+      "publication": "The Big Book Project",
+      "url": "https://thebigbookproject.substack.com/p/the-big-book-project-takes-on-james",
+      "start": "2027-01-25",
+      "end": "2027-06-01",
+      "freq": "other",
+      "cadence": "About 70 pages a week, with two posts a week",
+      "access": "free",
+      "notes": "James Elkins joins readers for a live Zoom each month to talk about the book and answer questions."
     },
     {
       "id": "pedro-paramo-rtc",
