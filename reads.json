@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "reads": [
+    {
+      "id": "red-chamber-de",
+      "title": "Dream of the Red Chamber",
+      "author": "Cao Xueqin",
+      "lang": "Chinese",
+      "translation": "Daniel Evensen (his own new translation)",
+      "series": "",
+      "host": "Daniel Evensen",
+      "publication": "Dream of the Red Chamber",
+      "url": "https://redchamber.blog",
+      "start": "2025-03-28",
+      "end": "",
+      "freq": "daily",
+      "cadence": "Daily posts, alternating a translated section with a commentary post",
+      "access": "paid",
+      "notes": "A living translation combined with a slow read, already well under way: join at any point."
+    },
     {
       "id": "neapolitan-novels-mby",
       "title": "The Neapolitan Novels",
