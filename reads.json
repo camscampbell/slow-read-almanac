@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -952,6 +952,23 @@
       "start": "2027-01-11",
       "end": "2027-03-21",
       "notes": "A French-language book club, read in French, with historical and cultural context, artistic pairings and discussion. Crime and Punishment, first of three novels."
+    },
+    {
+      "id": "great-gatsby-bmw",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "lang": "English",
+      "translation": "",
+      "series": "Learning through Literature",
+      "host": "Erica",
+      "publication": "Bookmark My World",
+      "url": "https://substack.com/home/post/p-227605628",
+      "start": "2027-01-11",
+      "end": "2027-06-14",
+      "freq": "fortnightly",
+      "cadence": "One chapter every other week",
+      "access": "free",
+      "notes": "History meets literature: learning about the period and place through the novel. Discussions run on bookclubs.com and Zoom, with posts on Substack."
     },
     {
       "id": "beethoven-sonatas-bb",
