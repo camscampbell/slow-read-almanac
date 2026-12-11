@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -901,6 +901,23 @@
       "cadence": "One book of the novel every three weeks or so",
       "access": "free",
       "notes": "Co-hosted across two Substacks."
+    },
+    {
+      "id": "don-quixote-rit",
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "lang": "Spanish",
+      "translation": "John Ormsby",
+      "series": "Don Quixote Read Along",
+      "host": "Reading in Transit",
+      "publication": "Reading in Transit",
+      "url": "https://substack.com/@readingintransit/note/c-363195829",
+      "start": "2027-01-06",
+      "end": "2027-12-29",
+      "freq": "weekly",
+      "cadence": "Two chapters every Wednesday",
+      "access": "free",
+      "notes": ""
     },
     {
       "id": "gogol-tales-ccr",
