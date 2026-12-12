@@ -1,0 +1,119 @@
+# Literary Lifespans
+
+An interactive timeline of writers' lives and works. No dependencies, no build step,
+no account, no event limit — three files served as static HTML.
+
+**Live:** https://camscampbell.github.io/literary-timeline/
+
+## What it does
+
+- Lifespan bars, colour-coded by category, sorted by birth year
+- Hatched bars and diamond markers for composers, so categories survive in greyscale
+- Publication markers on each bar (hollow = posthumous)
+- Era bands (reigns, wars) and dated moments behind the bars
+- Hover for dates, age and a works list; click a writer to isolate them
+- Filter by tradition, search by writer or title, zoom and pan
+- Light and dark themes
+- **Export to SVG or PNG** — for dropping straight into a Substack post
+- Table view for accessibility and for checking the data
+
+## Adding to it
+
+Everything lives in `data.json`. Nothing else needs touching.
+
+```json
+{
+  "name": "Lev Tolstoy",
+  "group": "russian",
+  "birth": 1828,
+  "death": 1910,
+  "works": [
+    { "title": "Anna Karenina", "year": 1878 },
+    { "title": "The Master and Margarita", "year": 1967, "posthumous": true }
+  ]
+}
+```
+
+- `group` must match one of the ids in the `groups` list at the top of the file.
+- To add a category, add it to `groups`. A group takes:
+
+```json
+{ "id": "composer", "label": "Russian composers", "short": "Composers",
+  "colour": "russian", "texture": "hatch", "marker": "diamond" }
+```
+
+  `short` is the filter-chip label; `colour` borrows another group's hue instead
+  of needing its own; `texture: "hatch"` draws diagonal stripes over the bar;
+  `marker: "diamond"` changes the work markers from circles.
+
+  For a genuinely new hue, add a `--series-<id>` variable to both the light and
+  dark `:root` blocks in `index.html`. Three hues is the safe maximum for
+  colourblind readers — past that, reuse a hue and reach for `texture` instead,
+  which is how the composers are kept distinct from the Russian writers.
+- `eras` draw shaded bands with a bracketed label; `moments` draw a dashed line.
+
+### Reign ribbons
+
+`ribbons` holds the strips of consecutive rulers above the chart. Each segment:
+
+```json
+{ "label": "Catherine the Great", "short": "Catherine II",
+  "start": 1762, "end": 1796, "note": "shown on hover" }
+```
+
+- `short` is used when the bar is too narrow for the full name.
+- `lane` puts a segment on a second row within the same ribbon, for a period
+  nested inside a reign — that is how the Regency sits under George III.
+- `accent` gives a segment the warm tint, to mark it out from the alternating greys.
+- The Russian ribbon runs unbroken from Michael I (1613) to Gorbachev, with a second
+  row beneath marking the Romanov dynasty, the Civil War and the Soviet Union.
+  The whole line is in the file. By default the chart
+  only draws as far back as the writers reach; the **To 1613** button
+  stretches it to the whole dynasty.
+
+## Running it locally
+
+The page loads `data.json` over HTTP, so open it through a server rather than
+double-clicking the file:
+
+```sh
+python3 -m http.server
+# then visit http://localhost:8000
+```
+
+## Publishing
+
+This is served as a folder inside the Slow Read Almanac repo, so it sits on the
+same domain at a path of its own:
+
+```
+slow-read-almanac/
+├── index.html          the almanac
+├── app.js
+├── reads.json
+├── CNAME
+└── lifespans/          this project
+    ├── index.html
+    ├── app.js
+    └── data.json
+```
+
+Commit the folder and it is live at `https://slowreadalmanac.com/lifespans/`.
+No DNS change, no second Pages site, no new CNAME — the existing one covers the
+whole domain. Visiting `/lifespans` without the trailing slash redirects to it.
+
+Everything the page loads is relative (`app.js`, `data.json`), so the folder can
+be renamed or moved without editing anything. The favicon links point at the
+almanac's icons at the domain root.
+
+The `home` block in `data.json` draws the back-link above the title:
+
+```json
+"home": { "label": "The Slow Read Almanac", "url": "/" }
+```
+
+Remove it and the link disappears.
+
+## Licence
+
+Code: MIT. The dates and titles in `data.json` are facts, freely reusable.

@@ -1,0 +1,896 @@
+{
+  "title": "Literary Lifespans",
+  "subtitle": "Writers and composers of the long nineteenth century, side by side",
+  "home": {
+    "label": "The Slow Read Almanac",
+    "url": "/"
+  },
+  "groups": [
+    {
+      "id": "russian",
+      "label": "Russian",
+      "short": "Russian"
+    },
+    {
+      "id": "british",
+      "label": "British",
+      "short": "British"
+    },
+    {
+      "id": "european",
+      "label": "Other European",
+      "short": "European"
+    },
+    {
+      "id": "composer",
+      "label": "Russian composers",
+      "short": "Composers",
+      "colour": "russian",
+      "texture": "hatch",
+      "marker": "diamond"
+    }
+  ],
+  "ribbons": [
+    {
+      "id": "russia",
+      "label": "Russian rule",
+      "segments": [
+        {
+          "label": "Michael I",
+          "short": "Michael I",
+          "start": 1613,
+          "end": 1645
+        },
+        {
+          "label": "Alexis I",
+          "short": "Alexis I",
+          "start": 1645,
+          "end": 1676
+        },
+        {
+          "label": "Feodor III",
+          "short": "Feodor III",
+          "start": 1676,
+          "end": 1682
+        },
+        {
+          "label": "Peter the Great",
+          "short": "Peter I",
+          "start": 1682,
+          "end": 1725,
+          "note": "Joint rule with Ivan V until 1696; Emperor from 1721"
+        },
+        {
+          "label": "Catherine I",
+          "short": "Cath. I",
+          "start": 1725,
+          "end": 1727
+        },
+        {
+          "label": "Peter II",
+          "short": "Peter II",
+          "start": 1727,
+          "end": 1730
+        },
+        {
+          "label": "Anna",
+          "short": "Anna",
+          "start": 1730,
+          "end": 1740
+        },
+        {
+          "label": "Ivan VI",
+          "short": "Ivan VI",
+          "start": 1740,
+          "end": 1741,
+          "note": "An infant; deposed and later imprisoned for life"
+        },
+        {
+          "label": "Elizabeth",
+          "short": "Elizabeth",
+          "start": 1741,
+          "end": 1762
+        },
+        {
+          "label": "Peter III",
+          "short": "Peter III",
+          "start": 1762,
+          "end": 1762,
+          "note": "Reigned six months; deposed by his wife"
+        },
+        {
+          "label": "Catherine the Great",
+          "short": "Catherine II",
+          "start": 1762,
+          "end": 1796
+        },
+        {
+          "label": "Paul I",
+          "short": "Paul I",
+          "start": 1796,
+          "end": 1801,
+          "note": "Assassinated"
+        },
+        {
+          "label": "Alexander I",
+          "short": "Alex. I",
+          "start": 1801,
+          "end": 1825,
+          "note": "Napoleon's invasion, 1812"
+        },
+        {
+          "label": "Nicholas I",
+          "short": "Nicholas I",
+          "start": 1825,
+          "end": 1855,
+          "note": "Pushkin's and Gogol's censor"
+        },
+        {
+          "label": "Alexander II",
+          "short": "Alex. II",
+          "start": 1855,
+          "end": 1881,
+          "note": "The Tsar Liberator; assassinated"
+        },
+        {
+          "label": "Alexander III",
+          "short": "Alex. III",
+          "start": 1881,
+          "end": 1894
+        },
+        {
+          "label": "Nicholas II",
+          "short": "Nicholas II",
+          "start": 1894,
+          "end": 1917,
+          "note": "Abdicated; last of the line"
+        },
+        {
+          "label": "Provisional Government",
+          "short": "Prov. Govt",
+          "start": 1917,
+          "end": 1917,
+          "note": "March to November 1917; Lvov, then Kerensky"
+        },
+        {
+          "label": "Lenin",
+          "short": "Lenin",
+          "start": 1917,
+          "end": 1924,
+          "note": "Gorky's friend and antagonist; Andreyev dies in exile, 1919"
+        },
+        {
+          "label": "Stalin",
+          "short": "Stalin",
+          "start": 1924,
+          "end": 1953,
+          "note": "Bulgakov writes The Master and Margarita in secret; Gorky returns from exile, 1932"
+        },
+        {
+          "label": "Khrushchev",
+          "short": "Khrushchev",
+          "start": 1953,
+          "end": 1964,
+          "note": "The Thaw; suppressed manuscripts begin to surface"
+        },
+        {
+          "label": "Brezhnev",
+          "short": "Brezhnev",
+          "start": 1964,
+          "end": 1982,
+          "note": "The Master and Margarita finally published, censored, 1966–67"
+        },
+        {
+          "label": "Andropov",
+          "short": "Andropov",
+          "start": 1982,
+          "end": 1984
+        },
+        {
+          "label": "Chernenko",
+          "short": "Chernenko",
+          "start": 1984,
+          "end": 1985
+        },
+        {
+          "label": "Gorbachev",
+          "short": "Gorbachev",
+          "start": 1985,
+          "end": 1991
+        },
+        {
+          "label": "Romanov dynasty",
+          "short": "Romanovs",
+          "start": 1613,
+          "end": 1917,
+          "accent": true,
+          "lane": 1
+        },
+        {
+          "label": "Civil War",
+          "short": "Civil War",
+          "start": 1918,
+          "end": 1922,
+          "accent": true,
+          "lane": 1,
+          "note": "Reds against Whites; the RSFSR before the Union"
+        },
+        {
+          "label": "Soviet Union",
+          "short": "USSR",
+          "start": 1922,
+          "end": 1991,
+          "accent": true,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "id": "britain",
+      "label": "British throne",
+      "segments": [
+        {
+          "label": "George III",
+          "short": "Geo. III",
+          "start": 1760,
+          "end": 1820
+        },
+        {
+          "label": "Regency",
+          "short": "Regency",
+          "start": 1811,
+          "end": 1820,
+          "accent": true,
+          "lane": 1,
+          "note": "George III judged unfit; the Prince of Wales rules as Regent"
+        },
+        {
+          "label": "George IV",
+          "short": "Geo. IV",
+          "start": 1820,
+          "end": 1830
+        },
+        {
+          "label": "William IV",
+          "short": "Wm. IV",
+          "start": 1830,
+          "end": 1837
+        },
+        {
+          "label": "Victoria",
+          "short": "Victoria",
+          "start": 1837,
+          "end": 1901
+        },
+        {
+          "label": "Edward VII",
+          "short": "Ed. VII",
+          "start": 1901,
+          "end": 1910
+        },
+        {
+          "label": "George V",
+          "short": "Geo. V",
+          "start": 1910,
+          "end": 1936
+        }
+      ]
+    }
+  ],
+  "eras": [
+    {
+      "label": "Napoleonic Wars",
+      "start": 1803,
+      "end": 1815
+    }
+  ],
+  "moments": [
+    {
+      "label": "Decembrist revolt",
+      "year": 1825
+    },
+    {
+      "label": "Emancipation of the serfs",
+      "year": 1861
+    },
+    {
+      "label": "October Revolution",
+      "year": 1917
+    }
+  ],
+  "people": [
+    {
+      "name": "Jane Austen",
+      "group": "british",
+      "birth": 1775,
+      "death": 1817,
+      "works": [
+        {
+          "title": "Sense and Sensibility",
+          "year": 1811
+        },
+        {
+          "title": "Pride and Prejudice",
+          "year": 1813
+        },
+        {
+          "title": "Emma",
+          "year": 1815
+        },
+        {
+          "title": "Persuasion",
+          "year": 1817,
+          "posthumous": true
+        }
+      ]
+    },
+    {
+      "name": "Alexander Pushkin",
+      "group": "russian",
+      "birth": 1799,
+      "death": 1837,
+      "works": [
+        {
+          "title": "Ruslan and Lyudmila",
+          "year": 1820
+        },
+        {
+          "title": "Eugene Onegin (complete)",
+          "year": 1833
+        },
+        {
+          "title": "The Queen of Spades",
+          "year": 1834
+        },
+        {
+          "title": "The Bronze Horseman",
+          "year": 1837,
+          "posthumous": true
+        }
+      ]
+    },
+    {
+      "name": "Nikolai Gogol",
+      "group": "russian",
+      "birth": 1809,
+      "death": 1852,
+      "works": [
+        {
+          "title": "Evenings on a Farm near Dikanka",
+          "year": 1831
+        },
+        {
+          "title": "The Government Inspector",
+          "year": 1836
+        },
+        {
+          "title": "Dead Souls",
+          "year": 1842
+        },
+        {
+          "title": "The Overcoat",
+          "year": 1842
+        }
+      ]
+    },
+    {
+      "name": "Charles Dickens",
+      "group": "british",
+      "birth": 1812,
+      "death": 1870,
+      "works": [
+        {
+          "title": "Oliver Twist",
+          "year": 1838
+        },
+        {
+          "title": "David Copperfield",
+          "year": 1850
+        },
+        {
+          "title": "Bleak House",
+          "year": 1853
+        },
+        {
+          "title": "Great Expectations",
+          "year": 1861
+        }
+      ]
+    },
+    {
+      "name": "Ivan Goncharov",
+      "group": "russian",
+      "birth": 1812,
+      "death": 1891,
+      "works": [
+        {
+          "title": "A Common Story",
+          "year": 1847
+        },
+        {
+          "title": "Oblomov",
+          "year": 1859
+        }
+      ]
+    },
+    {
+      "name": "Mikhail Lermontov",
+      "group": "russian",
+      "birth": 1814,
+      "death": 1841,
+      "works": [
+        {
+          "title": "A Hero of Our Time",
+          "year": 1840
+        }
+      ]
+    },
+    {
+      "name": "Charlotte Brontë",
+      "group": "british",
+      "birth": 1816,
+      "death": 1855,
+      "works": [
+        {
+          "title": "Jane Eyre",
+          "year": 1847
+        },
+        {
+          "title": "Villette",
+          "year": 1853
+        }
+      ]
+    },
+    {
+      "name": "Emily Brontë",
+      "group": "british",
+      "birth": 1818,
+      "death": 1848,
+      "works": [
+        {
+          "title": "Wuthering Heights",
+          "year": 1847
+        }
+      ]
+    },
+    {
+      "name": "Ivan Turgenev",
+      "group": "russian",
+      "birth": 1818,
+      "death": 1883,
+      "works": [
+        {
+          "title": "A Sportsman's Sketches",
+          "year": 1852
+        },
+        {
+          "title": "Fathers and Sons",
+          "year": 1862
+        }
+      ]
+    },
+    {
+      "name": "George Eliot",
+      "group": "british",
+      "birth": 1819,
+      "death": 1880,
+      "works": [
+        {
+          "title": "The Mill on the Floss",
+          "year": 1860
+        },
+        {
+          "title": "Middlemarch",
+          "year": 1872
+        },
+        {
+          "title": "Daniel Deronda",
+          "year": 1876
+        }
+      ]
+    },
+    {
+      "name": "Anne Brontë",
+      "group": "british",
+      "birth": 1820,
+      "death": 1849,
+      "works": [
+        {
+          "title": "Agnes Grey",
+          "year": 1847
+        },
+        {
+          "title": "The Tenant of Wildfell Hall",
+          "year": 1848
+        }
+      ]
+    },
+    {
+      "name": "Fyodor Dostoevsky",
+      "group": "russian",
+      "birth": 1821,
+      "death": 1881,
+      "works": [
+        {
+          "title": "Poor Folk",
+          "year": 1846
+        },
+        {
+          "title": "Notes from Underground",
+          "year": 1864
+        },
+        {
+          "title": "Crime and Punishment",
+          "year": 1866
+        },
+        {
+          "title": "The Idiot",
+          "year": 1869
+        },
+        {
+          "title": "Demons",
+          "year": 1872
+        },
+        {
+          "title": "The Brothers Karamazov",
+          "year": 1880
+        }
+      ]
+    },
+    {
+      "name": "Gustave Flaubert",
+      "group": "european",
+      "birth": 1821,
+      "death": 1880,
+      "works": [
+        {
+          "title": "Madame Bovary",
+          "year": 1857
+        },
+        {
+          "title": "Sentimental Education",
+          "year": 1869
+        }
+      ]
+    },
+    {
+      "name": "Lev Tolstoy",
+      "group": "russian",
+      "birth": 1828,
+      "death": 1910,
+      "works": [
+        {
+          "title": "Sevastopol Sketches",
+          "year": 1855
+        },
+        {
+          "title": "War and Peace",
+          "year": 1869
+        },
+        {
+          "title": "Anna Karenina",
+          "year": 1878
+        },
+        {
+          "title": "The Death of Ivan Ilyich",
+          "year": 1886
+        },
+        {
+          "title": "Resurrection",
+          "year": 1899
+        }
+      ]
+    },
+    {
+      "name": "Thomas Hardy",
+      "group": "british",
+      "birth": 1840,
+      "death": 1928,
+      "works": [
+        {
+          "title": "Far from the Madding Crowd",
+          "year": 1874
+        },
+        {
+          "title": "Tess of the d'Urbervilles",
+          "year": 1891
+        },
+        {
+          "title": "Jude the Obscure",
+          "year": 1895
+        }
+      ]
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "group": "european",
+      "birth": 1844,
+      "death": 1900,
+      "works": [
+        {
+          "title": "The Birth of Tragedy",
+          "year": 1872
+        },
+        {
+          "title": "Thus Spoke Zarathustra",
+          "year": 1883
+        },
+        {
+          "title": "Beyond Good and Evil",
+          "year": 1886
+        }
+      ]
+    },
+    {
+      "name": "Anton Chekhov",
+      "group": "russian",
+      "birth": 1860,
+      "death": 1904,
+      "works": [
+        {
+          "title": "The Seagull",
+          "year": 1896
+        },
+        {
+          "title": "Uncle Vanya",
+          "year": 1898
+        },
+        {
+          "title": "Three Sisters",
+          "year": 1901
+        },
+        {
+          "title": "The Cherry Orchard",
+          "year": 1904
+        }
+      ]
+    },
+    {
+      "name": "Maxim Gorky",
+      "group": "russian",
+      "birth": 1868,
+      "death": 1936,
+      "works": [
+        {
+          "title": "The Lower Depths",
+          "year": 1902
+        },
+        {
+          "title": "Mother",
+          "year": 1906
+        }
+      ]
+    },
+    {
+      "name": "Leonid Andreyev",
+      "group": "russian",
+      "birth": 1871,
+      "death": 1919,
+      "works": [
+        {
+          "title": "The Red Laugh",
+          "year": 1904
+        },
+        {
+          "title": "The Seven Who Were Hanged",
+          "year": 1908
+        }
+      ]
+    },
+    {
+      "name": "Mikhail Bulgakov",
+      "group": "russian",
+      "birth": 1891,
+      "death": 1940,
+      "works": [
+        {
+          "title": "The White Guard",
+          "year": 1925
+        },
+        {
+          "title": "The Master and Margarita",
+          "year": 1967,
+          "posthumous": true
+        }
+      ]
+    },
+    {
+      "name": "Mikhail Glinka",
+      "group": "composer",
+      "birth": 1804,
+      "death": 1857,
+      "works": [
+        {
+          "title": "A Life for the Tsar",
+          "year": 1836
+        },
+        {
+          "title": "Ruslan and Lyudmila",
+          "year": 1842
+        }
+      ]
+    },
+    {
+      "name": "Alexander Borodin",
+      "group": "composer",
+      "birth": 1833,
+      "death": 1887,
+      "works": [
+        {
+          "title": "In the Steppes of Central Asia",
+          "year": 1880
+        },
+        {
+          "title": "Prince Igor",
+          "year": 1890,
+          "posthumous": true
+        }
+      ]
+    },
+    {
+      "name": "Modest Mussorgsky",
+      "group": "composer",
+      "birth": 1839,
+      "death": 1881,
+      "works": [
+        {
+          "title": "Night on Bald Mountain",
+          "year": 1867
+        },
+        {
+          "title": "Boris Godunov",
+          "year": 1874
+        },
+        {
+          "title": "Pictures at an Exhibition",
+          "year": 1874
+        }
+      ]
+    },
+    {
+      "name": "Pyotr Tchaikovsky",
+      "group": "composer",
+      "birth": 1840,
+      "death": 1893,
+      "works": [
+        {
+          "title": "Swan Lake",
+          "year": 1877
+        },
+        {
+          "title": "Eugene Onegin",
+          "year": 1879
+        },
+        {
+          "title": "The Queen of Spades",
+          "year": 1890
+        },
+        {
+          "title": "Symphony No. 6, Pathétique",
+          "year": 1893
+        }
+      ]
+    },
+    {
+      "name": "Nikolai Rimsky-Korsakov",
+      "group": "composer",
+      "birth": 1844,
+      "death": 1908,
+      "works": [
+        {
+          "title": "Capriccio Espagnol",
+          "year": 1887
+        },
+        {
+          "title": "Scheherazade",
+          "year": 1888
+        },
+        {
+          "title": "The Golden Cockerel",
+          "year": 1909,
+          "posthumous": true
+        }
+      ]
+    },
+    {
+      "name": "Alexander Scriabin",
+      "group": "composer",
+      "birth": 1872,
+      "death": 1915,
+      "works": [
+        {
+          "title": "The Poem of Ecstasy",
+          "year": 1908
+        },
+        {
+          "title": "Prometheus",
+          "year": 1910
+        }
+      ]
+    },
+    {
+      "name": "Sergei Rachmaninoff",
+      "group": "composer",
+      "birth": 1873,
+      "death": 1943,
+      "works": [
+        {
+          "title": "Piano Concerto No. 2",
+          "year": 1901
+        },
+        {
+          "title": "The Isle of the Dead",
+          "year": 1909
+        },
+        {
+          "title": "Rhapsody on a Theme of Paganini",
+          "year": 1934
+        }
+      ]
+    },
+    {
+      "name": "Igor Stravinsky",
+      "group": "composer",
+      "birth": 1882,
+      "death": 1971,
+      "works": [
+        {
+          "title": "The Firebird",
+          "year": 1910
+        },
+        {
+          "title": "The Rite of Spring",
+          "year": 1913
+        },
+        {
+          "title": "Symphony of Psalms",
+          "year": 1930
+        }
+      ]
+    },
+    {
+      "name": "Sergei Prokofiev",
+      "group": "composer",
+      "birth": 1891,
+      "death": 1953,
+      "works": [
+        {
+          "title": "Peter and the Wolf",
+          "year": 1936
+        },
+        {
+          "title": "Romeo and Juliet",
+          "year": 1938
+        },
+        {
+          "title": "War and Peace",
+          "year": 1946
+        }
+      ]
+    },
+    {
+      "name": "Dmitri Shostakovich",
+      "group": "composer",
+      "birth": 1906,
+      "death": 1975,
+      "works": [
+        {
+          "title": "Lady Macbeth of the Mtsensk District",
+          "year": 1934
+        },
+        {
+          "title": "Symphony No. 5",
+          "year": 1937
+        },
+        {
+          "title": "Symphony No. 7, Leningrad",
+          "year": 1942
+        },
+        {
+          "title": "String Quartet No. 8",
+          "year": 1960
+        }
+      ]
+    }
+  ]
+}

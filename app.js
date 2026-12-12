@@ -84,7 +84,7 @@
         '<div class="mast-name"><p class="eyebrow">A shared calendar of Substack slow reads</p><h1>The Slow Read Almanac</h1>' +
         '<p>Long, patient reads of big books, one instalment at a time. Find a read to join, add it to your own calendar, or tell us about one you are hosting.</p></div>' +
         '<dl class="mast-stamp" id="stamp"></dl>' +
-        '<div class="mast-actions"><a class="btn" href="#submit" id="go-submit">Submit a slow read</a><button class="btn ghost" id="ics-all" type="button">Download all as .ics</button>' +
+        '<div class="mast-actions"><a class="btn" href="#submit" id="go-submit">Submit a slow read</a><button class="btn ghost" id="ics-all" type="button">Download all as .ics</button><a class="btn ghost" href="/lifespans/">Literary lifespans</a>' +
         '<div class="seg theme-seg" role="group" aria-label="Colour theme"><button type="button" data-theme-pick="auto">Auto</button><button type="button" data-theme-pick="light">Light</button><button type="button" data-theme-pick="dark">Dark</button></div></div>' +
       '</header>' +
       '<section aria-labelledby="tl-h"><div class="section-head"><h2 id="tl-h">The year in reads</h2><div class="filters" id="filters"></div></div>' +
