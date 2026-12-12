@@ -96,6 +96,25 @@
   .btn-sm { display: inline-flex; align-items: center; gap: 7px; }
   .btn-sm .swatch { width: 10px; height: 10px; border-radius: 2px; flex: none; }
   svg { display: block; font-family: var(--f-body); }
+
+  /* The name column is pinned while the chart scrolls under it, the same way
+     .tl-label is pinned in the almanac's calendar. It sits on top of the gutter
+     the SVG already reserves — the negative margin stops it adding width, and
+     the opaque background hides the SVG's own copy of the names, which stays in
+     the file so that exports are complete. */
+  .chart-row { display: flex; align-items: flex-start; width: max-content; }
+  .names {
+    position: sticky; left: 0; z-index: 2; flex: none;
+    width: 198px; margin-right: -198px;
+    background: var(--surface); border-right: 1px solid var(--rule);
+  }
+  .names span {
+    position: absolute; right: 15px; transform: translateY(-50%);
+    white-space: nowrap; font-family: var(--f-body);
+  }
+  .names .n { font-size: 14px; font-weight: 600; color: var(--ink); }
+  .names .r { font-size: 11px; color: var(--muted); }
+  .names .faded { opacity: 0.2; }
   .bar { cursor: pointer; }
   .dim { opacity: 0.2; }
   #tooltip {
@@ -162,7 +181,12 @@
         </span>
       </div>
     </div>
-    <div class="tl-scroll" id="scroller"><svg id="chart" role="img" aria-label="Timeline of writers' and composers' lifespans"></svg></div>
+    <div class="tl-scroll" id="scroller">
+      <div class="chart-row">
+        <div class="names" id="names" aria-hidden="true"></div>
+        <svg id="chart" role="img" aria-label="Timeline of writers' and composers' lifespans"></svg>
+      </div>
+    </div>
     <div class="legend">
       <span class="key-mark"><i class="round"></i> publication</span>
       <span class="key-mark"><i class="diamond"></i> composition</span>

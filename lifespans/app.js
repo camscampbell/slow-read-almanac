@@ -139,6 +139,8 @@ function render() {
   const people = visiblePeople();
   chart.replaceChildren();
   if (!people.length) {
+    el('names').replaceChildren();
+    el('names').style.height = '0px';
     chart.setAttribute('width', 400); chart.setAttribute('height', 80);
     chart.append(node('text', { x: 8, y: 40, fill: P.muted, 'font-family': SANS, 'font-size': 14 },
       'No writers match the current filters.'));
@@ -215,6 +217,8 @@ function render() {
   }
   chart.append(defs);
 
+  const pinned = [];
+
   /* era bands behind the plot */
   for (const e of state.data.eras) {
     const x0 = x(e.start), x1 = x(e.end);
@@ -263,6 +267,7 @@ function render() {
       x: M.left - 14, y: ry + rh / 2, fill: P.muted, 'text-anchor': 'end',
       'dominant-baseline': 'central', 'font-family': SANS, 'font-size': 11,
     }, r.label));
+    pinned.push({ cls: 'r', top: ry + rh / 2, text: r.label });
 
     const tick = {}, labels = [];
     r.segments.forEach((s) => {
@@ -337,6 +342,7 @@ function render() {
       'dominant-baseline': 'central', 'font-family': SANS, 'font-size': 14,
       'font-weight': 600,
     }, p.name));
+    pinned.push({ cls: 'n', top: yMid, text: p.name, faded: p.faded });
 
     const x0 = x(p.birth), x1 = x(p.death);
     const bar = node('rect', {
@@ -388,6 +394,16 @@ function render() {
     }
     chart.append(g);
   });
+
+  const names = el('names');
+  names.style.height = H + 'px';
+  names.replaceChildren(...pinned.map((p) => {
+    const s = document.createElement('span');
+    s.className = p.cls + (p.faded ? ' faded' : '');
+    s.style.top = p.top + 'px';
+    s.textContent = p.text;
+    return s;
+  }));
 }
 
 /* ---------- table view ---------- */
