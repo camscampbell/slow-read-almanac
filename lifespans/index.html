@@ -75,8 +75,14 @@
     --series-russian: #269bdf; --series-british: #cc7d21; --series-european: #28ab78; }
 
   /* The almanac caps .tl-scroll at 640px for its calendar; this chart is read
-     across all its rows at once, so it scrolls with the page instead. */
-  #scroller { max-height: none; overflow-x: auto; overflow-y: hidden; }
+     across all its rows at once, so it scrolls with the page instead.
+     overscroll-behavior must go back to auto: .tl-scroll sets it to contain,
+     which is right for a panel that scrolls vertically but here swallows the
+     wheel instead of letting the page scroll under the cursor. */
+  #scroller {
+    max-height: none; overflow-x: auto; overflow-y: hidden;
+    overscroll-behavior: auto;
+  }
 
   #app { max-width: 1180px; margin: 0 auto; padding-block: 28px 64px;
          padding-left: max(16px, env(safe-area-inset-left, 0px));
