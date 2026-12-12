@@ -114,6 +114,31 @@ The `home` block in `data.json` draws the back-link above the title:
 
 Remove it and the link disappears.
 
+## Styling
+
+The page is styled to match the almanac rather than standing on its own:
+
+- it links `/styles.css`, so the almanac's tokens, buttons, masthead and panel
+  styles apply here too, and a change there flows through automatically;
+- a fallback copy of the tokens sits in a `<style>` block above that link, so the
+  page still looks right if it is ever opened outside the site;
+- the theme control writes the same `almanac-theme` key in `localStorage` as the
+  almanac, so a reader's Auto/Light/Dark choice carries between the two pages;
+- `#scroller` overrides the 640px cap `styles.css` puts on `.tl-scroll` — the
+  calendar wants a capped scroll box, this chart wants all its rows at once.
+
+### Series colours
+
+`--series-russian`, `--series-british` and `--series-european` hold the hue
+angles of the almanac's `--lang-1`, `--lang-4` and `--lang-10` (slate blue,
+ochre, emerald), stepped up in chroma. The almanac's own values are tuned for
+10px legend dots and fail colourblind separation at bar size — every three-colour
+combination of them tested below the Delta E floor. These steps hold the same
+hues and pass in both light and dark.
+
+Three is the practical maximum. A fourth hue cannot be separated from these,
+which is why the composers reuse the Russian blue with a hatch.
+
 ## Licence
 
 Code: MIT. The dates and titles in `data.json` are facts, freely reusable.

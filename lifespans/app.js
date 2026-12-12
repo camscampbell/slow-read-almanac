@@ -2,7 +2,7 @@
    Data lives in data.json; this file only draws it. */
 
 const SVGNS = 'http://www.w3.org/2000/svg';
-const M = { right: 88, bottom: 44, left: 176 };
+const M = { right: 88, bottom: 44, left: 198 };
 const ROW_H = 30, BAR_H = 18, BAR_R = 4;
 const RIBBON_H = 18, RIBBON_SUB_GAP = 2, RIBBON_GAP = 9;
 const LANE_H = 17;
@@ -22,20 +22,28 @@ const el = (id) => document.getElementById(id);
 const chart = el('chart');
 const tip = el('tooltip');
 
+function isDark() {
+  const t = document.documentElement.getAttribute('data-theme');
+  if (t === 'dark') return true;
+  if (t === 'light') return false;
+  return matchMedia('(prefers-color-scheme: dark)').matches;
+}
+
 function palette() {
   const cs = getComputedStyle(document.documentElement);
-  const v = (n) => cs.getPropertyValue(n).trim();
-  const dark = document.documentElement.dataset.theme === 'dark';
+  const v = (n, f) => cs.getPropertyValue(n).trim() || f;
+  const dark = isDark();
   return {
-    surface: v('--surface-1'),
-    band: dark ? '#24231f' : '#f4f0ea',
-    ribbonA: dark ? '#262523' : '#eeeae3',
-    ribbonB: dark ? '#2f2d2a' : '#e3ddd3',
-    ribbonAccent: dark ? '#3c342a' : '#e9dcc5',
-    rule: v('--rule'),
-    text: v('--text-primary'),
-    muted: v('--text-secondary'),
-    grid: dark ? '#2e2c2a' : '#edeae5',
+    surface: v('--surface', '#F8F9F6'),
+    band: dark ? '#222B36' : '#E7ECE7',
+    ribbonA: dark ? '#1F2732' : '#EDF0EC',
+    ribbonB: dark ? '#2A3440' : '#DFE5E0',
+    ribbonAccent: v('--accent-soft', '#EADCE5'),
+    rule: v('--rule', '#CAD1CB'),
+    text: v('--ink', '#1B2430'),
+    muted: v('--muted', '#5A6570'),
+    grid: dark ? '#232C37' : '#E6EAE6',
+    accent: v('--accent', '#6A2C5B'),
     group: {
       russian: v('--series-russian'),
       british: v('--series-british'),
@@ -51,9 +59,11 @@ function node(name, attrs = {}, text) {
   return n;
 }
 
-const SANS = 'ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif';
-const SERIF = 'Lora, Iowan Old Style, Georgia, Times New Roman, serif';
-const CH_SANS = 5.95;   /* approx advance width at 11px */
+const SANS = "Figtree, system-ui, -apple-system, 'Segoe UI', sans-serif";
+const SERIF = SANS;
+const DATA = "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace";
+const CH_SANS = 5.9;    /* Figtree advance at 11px */
+const CH_DATA = 6.65;   /* Plex Mono advance at 11px */
 
 /* ---------- tooltip ---------- */
 function showTip(html, evt) {
@@ -167,7 +177,7 @@ function render() {
     const mx = x(m.year);
     annos.push({
       type: 'moment', label: `${m.year}  ${m.label}`, year: m.year,
-      x0: mx, x1: mx + (m.label.length + 6) * CH_SANS,
+      x0: mx, x1: mx + 5 * CH_DATA + (m.label.length + 2) * CH_SANS,
     });
   }
   const laneCount = allocateLanes(annos);
@@ -215,7 +225,7 @@ function render() {
     const mx = x(m.year);
     chart.append(node('line', {
       x1: mx, x2: mx, y1: ribTop, y2: top + plotH,
-      stroke: P.muted, 'stroke-width': 1, 'stroke-dasharray': '2 4', opacity: 0.55,
+      stroke: P.accent, 'stroke-width': 1, 'stroke-dasharray': '2 4', opacity: 0.6,
     }));
   }
 
@@ -294,8 +304,8 @@ function render() {
     }));
     chart.append(node('text', {
       x: gx, y: top + plotH + 20, fill: major ? P.text : P.muted,
-      'font-family': SANS, 'font-size': major ? 12 : 11,
-      'font-weight': major ? 600 : 400, 'text-anchor': 'middle',
+      'font-family': DATA, 'font-size': major ? 12 : 11,
+      'font-weight': major ? 500 : 400, 'text-anchor': 'middle',
     }, yr));
   }
   chart.append(node('line', {
@@ -314,7 +324,8 @@ function render() {
 
     g.append(node('text', {
       x: M.left - 14, y: yMid, fill: P.text, 'text-anchor': 'end',
-      'dominant-baseline': 'central', 'font-family': SERIF, 'font-size': 14,
+      'dominant-baseline': 'central', 'font-family': SANS, 'font-size': 14,
+      'font-weight': 600,
     }, p.name));
 
     const x0 = x(p.birth), x1 = x(p.death);
@@ -345,7 +356,7 @@ function render() {
     }
     g.append(node('text', {
       x: labelX, y: yMid, fill: P.muted, 'dominant-baseline': 'central',
-      'font-family': SANS, 'font-size': 11,
+      'font-family': DATA, 'font-size': 11,
     }, `${p.birth}–${p.death}`));
 
     if (state.showWorks) {
@@ -376,7 +387,7 @@ function renderTable() {
   for (const p of visiblePeople()) {
     const tr = document.createElement('tr');
     const label = (state.data.groups.find((g) => g.id === p.group) || {}).label || '';
-    tr.innerHTML = `<td>${esc(p.name)}</td><td>${p.birth}–${p.death}</td><td>${p.death - p.birth}</td>` +
+    tr.innerHTML = `<td>${esc(p.name)}</td><td class="num">${p.birth}–${p.death}</td><td class="num">${p.death - p.birth}</td>` +
       `<td>${esc(label)}</td><td>${p.works.map((w) => `${esc(w.title)} (${w.year})`).join('; ')}</td>`;
     body.append(tr);
   }
@@ -386,7 +397,7 @@ function renderTable() {
     for (const s of r.segments) {
       const tr = document.createElement('tr');
       tr.innerHTML = `<td>${esc(s.label)}</td>` +
-        `<td>${s.start === s.end ? s.start : `${s.start}–${s.end}`}</td>` +
+        `<td class="num">${s.start === s.end ? s.start : `${s.start}–${s.end}`}</td>` +
         `<td>${esc(r.label)}</td><td>${esc(s.note || '')}</td>`;
       rbody.append(tr);
     }
@@ -400,16 +411,58 @@ function download(blob, name) {
   a.href = url; a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
-function serialise() {
+/* An SVG rasterised through an <img> is its own document and cannot see the
+   page's webfonts, so the faces are inlined into the export. If the fetch
+   fails the export still works, in the fallback stack. */
+const FONT_URL = 'https://fonts.googleapis.com/css2?family=Figtree:wght@400;600' +
+  '&family=IBM+Plex+Mono:wght@400;500&display=swap';
+let FONT_CSS;
+async function fontCss() {
+  if (FONT_CSS !== undefined) return FONT_CSS;
+  FONT_CSS = '';
+  try {
+    let css = await (await fetch(FONT_URL)).text();
+    const urls = [...new Set([...css.matchAll(/url\((https:\/\/[^)]+)\)/g)].map((m) => m[1]))];
+    const pairs = await Promise.all(urls.map(async (u) => {
+      const bytes = new Uint8Array(await (await fetch(u)).arrayBuffer());
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return [u, 'data:font/woff2;base64,' + btoa(bin)];
+    }));
+    for (const [u, d] of pairs) css = css.split(u).join(d);
+    FONT_CSS = css;
+  } catch (e) { FONT_CSS = ''; }
+  return FONT_CSS;
+}
+
+function serialise(css) {
   const clone = chart.cloneNode(true);
   clone.setAttribute('xmlns', SVGNS);
-  clone.querySelectorAll('.dim').forEach((n) => n.setAttribute('opacity', '0.18'));
+  clone.querySelectorAll('.dim').forEach((n) => n.setAttribute('opacity', '0.2'));
+  if (css) {
+    const style = document.createElementNS(SVGNS, 'style');
+    style.textContent = css;
+    clone.insertBefore(style, clone.firstChild);
+  }
   return new XMLSerializer().serializeToString(clone);
 }
-function exportSVG() {
-  download(new Blob([serialise()], { type: 'image/svg+xml' }), 'literary-lifespans.svg');
+
+function busy(id, on) {
+  const b = el(id);
+  b.disabled = on;
+  b.textContent = on ? 'Preparing…' : b.dataset.label;
 }
-function exportPNG() {
+
+async function exportSVG() {
+  busy('svgBtn', true);
+  const s = serialise(await fontCss());
+  busy('svgBtn', false);
+  download(new Blob([s], { type: 'image/svg+xml' }), 'literary-lifespans.svg');
+}
+
+async function exportPNG() {
+  busy('pngBtn', true);
+  const css = await fontCss();
   const scale = 2;
   const w = +chart.getAttribute('width'), h = +chart.getAttribute('height');
   const img = new Image();
@@ -421,8 +474,10 @@ function exportPNG() {
     ctx.fillRect(0, 0, c.width, c.height);
     ctx.drawImage(img, 0, 0, c.width, c.height);
     c.toBlob((b) => download(b, 'literary-lifespans.png'), 'image/png');
+    busy('pngBtn', false);
   };
-  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(serialise());
+  img.onerror = () => busy('pngBtn', false);
+  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(serialise(css));
 }
 
 /* ---------- controls ---------- */
@@ -431,12 +486,13 @@ function buildFilters() {
   box.replaceChildren();
   for (const g of state.data.groups) {
     const b = document.createElement('button');
-    b.className = 'chip';
+    b.type = 'button';
+    b.className = 'btn-sm';
     b.setAttribute('aria-pressed', 'true');
     const hatch = g.texture === 'hatch'
-      ? 'background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.6) 0 1.5px,transparent 1.5px 3.5px);'
+      ? 'background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.62) 0 1.5px,transparent 1.5px 3.5px);'
       : '';
-    b.innerHTML = `<span class="dot" style="background-color:var(--series-${g.colour || g.id});${hatch}"></span>` +
+    b.innerHTML = `<span class="swatch" style="background-color:var(--series-${g.colour || g.id});${hatch}"></span>` +
       esc(g.short || g.label);
     b.title = g.label;
     b.addEventListener('click', () => {
@@ -448,6 +504,38 @@ function buildFilters() {
     box.append(b);
   }
 }
+
+/* The masthead stamp, in the almanac's own form */
+function renderStamp() {
+  const people = state.data.people;
+  const counts = {};
+  for (const p of people) counts[p.group] = (counts[p.group] || 0) + 1;
+  const rows = state.data.groups
+    .filter((g) => counts[g.id])
+    .map((g) => [g.label, counts[g.id]]);
+  rows.push(['Works listed', people.reduce((n, p) => n + p.works.length, 0)]);
+  rows.push(['Span', `${Math.min(...people.map((p) => p.birth))}–${Math.max(...people.map((p) => p.death))}`]);
+  el('stamp').innerHTML = rows
+    .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+}
+
+/* Theme: shares the almanac's stored choice, so it carries between pages */
+function currentTheme() {
+  try { return localStorage.getItem('almanac-theme') || 'auto'; } catch (e) { return 'auto'; }
+}
+function setTheme(choice) {
+  if (choice === 'light' || choice === 'dark') document.documentElement.setAttribute('data-theme', choice);
+  else document.documentElement.removeAttribute('data-theme');
+  try {
+    if (choice === 'auto') localStorage.removeItem('almanac-theme');
+    else localStorage.setItem('almanac-theme', choice);
+  } catch (e) {}
+  document.querySelectorAll('[data-theme-pick]').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.themePick === choice));
+  });
+  render();
+}
+
 function refresh() { render(); renderTable(); }
 
 function toggle(id, key) {
@@ -471,17 +559,18 @@ function wire() {
     el('tableView').hidden = !on;
     e.target.setAttribute('aria-pressed', String(on));
   };
-  el('themeBtn').onclick = (e) => {
-    const dark = document.documentElement.dataset.theme === 'dark';
-    document.documentElement.dataset.theme = dark ? 'light' : 'dark';
-    e.target.textContent = dark ? 'Dark' : 'Light';
-    render();
-  };
+  document.querySelectorAll('[data-theme-pick]').forEach((b) => {
+    b.addEventListener('click', () => setTheme(b.dataset.themePick));
+  });
+  setTheme(currentTheme());
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+    if (currentTheme() === 'auto') render();
+  });
+  for (const id of ['svgBtn', 'pngBtn']) el(id).dataset.label = el(id).textContent;
   el('svgBtn').onclick = exportSVG;
   el('pngBtn').onclick = exportPNG;
   let t;
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(render, 120); });
-  if (matchMedia('(prefers-color-scheme: dark)').matches) el('themeBtn').click();
 }
 
 async function boot() {
@@ -498,8 +587,8 @@ async function boot() {
     const home = el('home');
     home.href = data.home.url;
     home.textContent = `\u2190 ${data.home.label || 'Home'}`;
-    home.hidden = false;
   }
+  renderStamp();
   document.title = data.title;
   buildFilters();
   wire();
