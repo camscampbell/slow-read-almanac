@@ -166,17 +166,21 @@ function render() {
   /* annotations (eras + moments) occupy stacked label lanes above everything */
   const annos = [];
   for (const e of state.data.eras) {
-    const x0 = x(e.start), x1 = x(e.end), lw = e.label.length * CH_SANS;
-    const wide = (x1 - x0) >= lw;
+    const x0 = x(e.start), x1 = x(e.end);
+    const years = e.start === e.end ? `${e.start}` : `${e.start}\u2013${e.end}`;
+    const w = e.label.length * CH_SANS + CH_SANS + years.length * CH_DATA;
+    /* Centred on the band, so a label wider than the band overhangs evenly
+       and still reads as belonging to it. Clamped inside the plot. */
+    const tx = Math.max(M.left + w / 2, Math.min((x0 + x1) / 2, M.left + innerW - w / 2));
     annos.push({
-      type: 'era', label: e.label, ex0: x0, ex1: x1, wide,
-      tx: wide ? (x0 + x1) / 2 : x0, x0, x1: wide ? x1 : x0 + lw + 12,
+      type: 'era', label: e.label, years, ex0: x0, ex1: x1,
+      tx, x0: tx - w / 2 - 6, x1: tx + w / 2 + 6,
     });
   }
   for (const m of state.data.moments) {
     const mx = x(m.year);
     annos.push({
-      type: 'moment', label: `${m.year}  ${m.label}`, year: m.year,
+      type: 'moment', label: m.label, years: `${m.year}`, year: m.year,
       x0: mx, x1: mx + 5 * CH_DATA + (m.label.length + 2) * CH_SANS,
     });
   }
@@ -235,14 +239,20 @@ function render() {
     if (a.type === 'era') {
       chart.append(node('path', {
         d: `M${a.ex0} ${y + 2} L${a.ex0} ${y + 7} L${a.ex1} ${y + 7} L${a.ex1} ${y + 2}`,
-        fill: 'none', stroke: P.muted, 'stroke-width': 1, opacity: 0.55,
+        fill: 'none', stroke: P.muted, 'stroke-width': 1, opacity: 0.75,
       }));
     }
-    chart.append(node('text', {
-      x: a.type === 'moment' ? a.x0 + 5 : a.tx, y, fill: P.muted,
-      'text-anchor': a.type === 'era' && a.wide ? 'middle' : 'start',
-      'font-family': SANS, 'font-size': 11, 'letter-spacing': '0.02em',
-    }, a.label));
+    const era = a.type === 'era';
+    const label = node('text', {
+      x: era ? a.tx : a.x0 + 5, y, fill: P.muted,
+      'text-anchor': era ? 'middle' : 'start',
+      'font-size': 11, 'letter-spacing': '0.02em',
+    });
+    const words = node('tspan', { 'font-family': SANS }, a.label);
+    const dates = node('tspan', { 'font-family': DATA }, a.years);
+    if (era) { label.append(words, document.createTextNode(' '), dates); }
+    else { label.append(dates, document.createTextNode('  '), words); }
+    chart.append(label);
   }
 
   /* reign ribbons */
