@@ -52,6 +52,11 @@ Each person carries two categories, and each is drawn a different way:
   at 135, so the two are told apart at a glance. `marker` is `circle`,
   `diamond` or `square`. Leave `texture` out for a solid bar.
 
+  `"on": false` starts a category switched off. Composers and painters do, so
+  the chart opens at the twenty writers rather than all forty-nine rows; a line
+  above the chart names whatever is hidden and disappears once everything is on.
+  The same flag works on a `groups` entry.
+
   Keeping the two apart is what lets a German composer and a Russian one share
   the hatching while keeping their own colours.
 

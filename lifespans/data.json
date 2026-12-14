@@ -35,7 +35,8 @@
       "short": "Composers",
       "texture": "hatch",
       "angle": 45,
-      "marker": "diamond"
+      "marker": "diamond",
+      "on": false
     },
     {
       "id": "painter",
@@ -43,7 +44,8 @@
       "short": "Painters",
       "texture": "hatch",
       "angle": 135,
-      "marker": "square"
+      "marker": "square",
+      "on": false
     }
   ],
   "ribbons": [

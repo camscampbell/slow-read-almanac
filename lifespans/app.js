@@ -519,7 +519,7 @@ function chipRow(boxId, defs, set, textured) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'btn-sm';
-    b.setAttribute('aria-pressed', 'true');
+    b.setAttribute('aria-pressed', String(set.has(g.id)));
     let mark;
     if (textured) {
       const angle = g.angle || 45;
@@ -577,7 +577,29 @@ function setTheme(choice) {
   render();
 }
 
-function refresh() { render(); renderTable(); }
+function listWords(items) {
+  if (items.length <= 1) return items.join('');
+  return items.slice(0, -1).join(', ') + ' and ' + items[items.length - 1];
+}
+
+function renderHint() {
+  const hidden = (state.data.disciplines || []).filter((d) => !state.disciplines.has(d.id));
+  const hint = el('hint');
+  if (!hidden.length) { hint.hidden = true; return; }
+  const names = hidden.map((d, i) => {
+    const label = d.label.toLowerCase();
+    return i === 0 ? label[0].toUpperCase() + label.slice(1) : label;
+  });
+  /* every label is a plural noun, so the verb stays plural; only the
+     word "button" changes with the count */
+  const btn = hidden.length === 1 ? 'button' : 'buttons';
+  hint.innerHTML = `${esc(listWords(names))} are hidden. ` +
+    `Switch them on with the <b>${hidden.map((d) => esc(d.short || d.label)).join('</b> and <b>')}</b> ` +
+    `${btn} above.`;
+  hint.hidden = false;
+}
+
+function refresh() { render(); renderTable(); renderHint(); }
 
 function toggle(id, key) {
   el(id).onclick = (e) => {
@@ -622,7 +644,8 @@ async function boot() {
   }
   state.data = data;
   state.groups = new Set(data.groups.map((g) => g.id));
-  state.disciplines = new Set((data.disciplines || []).map((d) => d.id));
+  state.disciplines = new Set(
+    (data.disciplines || []).filter((d) => d.on !== false).map((d) => d.id));
   el('title').textContent = data.title;
   el('subtitle').textContent = data.subtitle || '';
   if (data.home && data.home.url) {
