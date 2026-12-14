@@ -68,11 +68,11 @@
 <style>
   /* Series colours: the almanac's slate blue, ochre and emerald hues, stepped
      up in chroma so they clear colourblind separation at bar size. */
-  :root { --series-russian: #166d9e; --series-british: #b8701d; --series-european: #229a6c; }
+  :root { --series-russian: #166d9e; --series-british: #b8701d; --series-elsewhere: #229a6c; }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-    --series-russian: #269bdf; --series-british: #cc7d21; --series-european: #28ab78; } }
+    --series-russian: #269bdf; --series-british: #cc7d21; --series-elsewhere: #28ab78; } }
   :root[data-theme="dark"] {
-    --series-russian: #269bdf; --series-british: #cc7d21; --series-european: #28ab78; }
+    --series-russian: #269bdf; --series-british: #cc7d21; --series-elsewhere: #28ab78; }
 
   /* The almanac caps .tl-scroll at 640px for its calendar; this chart is read
      across all its rows at once, so it scrolls with the page instead.
@@ -105,7 +105,7 @@
   .chart-row { display: flex; align-items: flex-start; width: max-content; }
   .names {
     position: sticky; left: 0; z-index: 2; flex: none;
-    width: 198px; margin-right: -198px;
+    width: 214px; margin-right: -214px;
     background: var(--surface); border-right: 1px solid var(--rule);
   }
   .names span {
@@ -134,6 +134,7 @@
   .key-mark i { width: 9px; height: 9px; background: var(--muted); display: inline-block; }
   .key-mark i.round { border-radius: 50%; }
   .key-mark i.diamond { transform: rotate(45deg); }
+  .key-mark i.square { width: 8px; height: 8px; }
   table { border-collapse: collapse; width: 100%; font-size: 14px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
   th { font-family: var(--f-data); font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 500; }
@@ -170,6 +171,7 @@
       <h2 id="tl-h">A life at a time</h2>
       <div class="filters">
         <span id="filters" style="display:flex;gap:8px;flex-wrap:wrap"></span>
+        <span id="discFilters" style="display:flex;gap:8px;flex-wrap:wrap"></span>
         <button class="btn-sm" id="worksBtn" type="button" aria-pressed="true">Works</button>
         <button class="btn-sm" id="reignsBtn" type="button" aria-pressed="true">Reigns</button>
         <button class="btn-sm" id="fullBtn" type="button" aria-pressed="false" title="Stretch the chart back to 1613">To 1613</button>
@@ -190,7 +192,8 @@
     <div class="legend">
       <span class="key-mark"><i class="round"></i> publication</span>
       <span class="key-mark"><i class="diamond"></i> composition</span>
-      <span>Hollow markers are posthumous. Hatched bars are composers.</span>
+      <span class="key-mark"><i class="square"></i> painting</span>
+      <span>Colour is nationality, hatching the art form. Hollow markers are posthumous.</span>
       <span>Click a bar to isolate it.</span>
     </div>
   </section>

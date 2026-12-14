@@ -8,7 +8,7 @@ no account, no event limit — three files served as static HTML.
 ## What it does
 
 - Lifespan bars, colour-coded by category, sorted by birth year
-- Hatched bars and diamond markers for composers, so categories survive in greyscale
+- Hatching and marker shape for the art form, so categories survive in greyscale
 - Publication markers on each bar (hollow = posthumous)
 - Era bands (reigns, wars) and dated moments behind the bars
 - Hover for dates, age and a works list; click a writer to isolate them
@@ -35,21 +35,31 @@ Everything lives in `data.json`. Nothing else needs touching.
 ```
 
 - `group` must match one of the ids in the `groups` list at the top of the file.
-- To add a category, add it to `groups`. A group takes:
+Each person carries two categories, and each is drawn a different way:
+
+- `group` is nationality and sets the **colour** — `russian`, `british`,
+  `elsewhere`. Add one to `groups` and give it a `--series-<id>` variable in
+  both `:root` blocks of `index.html`.
+- `discipline` is the art form and sets the **hatching and marker shape** —
+  `writer`, `composer`, `painter`. Add one to `disciplines`:
 
 ```json
-{ "id": "composer", "label": "Russian composers", "short": "Composers",
-  "colour": "russian", "texture": "hatch", "marker": "diamond" }
+{ "id": "painter", "label": "Painters", "short": "Painters",
+  "texture": "hatch", "angle": 135, "marker": "square" }
 ```
 
-  `short` is the filter-chip label; `colour` borrows another group's hue instead
-  of needing its own; `texture: "hatch"` draws diagonal stripes over the bar;
-  `marker: "diamond"` changes the work markers from circles.
+  `angle` is the hatch direction in degrees; composers run at 45 and painters
+  at 135, so the two are told apart at a glance. `marker` is `circle`,
+  `diamond` or `square`. Leave `texture` out for a solid bar.
 
-  For a genuinely new hue, add a `--series-<id>` variable to both the light and
-  dark `:root` blocks in `index.html`. Three hues is the safe maximum for
-  colourblind readers — past that, reuse a hue and reach for `texture` instead,
-  which is how the composers are kept distinct from the Russian writers.
+  Keeping the two apart is what lets a German composer and a Russian one share
+  the hatching while keeping their own colours.
+
+Three colours is the hard maximum. A fourth hue cannot be separated from these
+three for colourblind readers — a neutral grey was tested too and fails as
+well. That is the reason for the two-dimensional scheme: colour carries
+nationality, which has three values, and everything else is carried by texture
+and marker shape.
 - `eras` draw shaded bands with a bracketed label; `moments` draw a dashed line.
 
 ### Reign ribbons

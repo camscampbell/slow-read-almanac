@@ -2,7 +2,7 @@
    Data lives in data.json; this file only draws it. */
 
 const SVGNS = 'http://www.w3.org/2000/svg';
-const M = { right: 88, bottom: 44, left: 198 };
+const M = { right: 88, bottom: 44, left: 214 };
 const ROW_H = 30, BAR_H = 18, BAR_R = 4;
 const RIBBON_H = 18, RIBBON_SUB_GAP = 2, RIBBON_GAP = 9;
 const LANE_H = 17;
@@ -10,6 +10,7 @@ const LANE_H = 17;
 const state = {
   data: null,
   groups: new Set(),
+  disciplines: new Set(),
   showWorks: true,
   showReigns: true,
   fullReigns: false,
@@ -47,7 +48,7 @@ function palette() {
     group: {
       russian: v('--series-russian'),
       british: v('--series-british'),
-      european: v('--series-european'),
+      elsewhere: v('--series-elsewhere'),
     },
   };
 }
@@ -99,10 +100,8 @@ function allocateLanes(items) {
 }
 
 function groupDef(id) { return state.data.groups.find((g) => g.id === id) || {}; }
-function groupColour(P, id) {
-  const g = groupDef(id);
-  return P.group[g.colour || id] || P.muted;
-}
+function discDef(id) { return (state.data.disciplines || []).find((d) => d.id === id) || {}; }
+function groupColour(P, id) { return P.group[id] || P.muted; }
 
 function esc(s) {
   return String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -122,7 +121,7 @@ function ribbonHeight(r) {
 function visiblePeople() {
   const q = state.query.trim().toLowerCase();
   return state.data.people
-    .filter((p) => state.groups.has(p.group))
+    .filter((p) => state.groups.has(p.group) && state.disciplines.has(p.discipline))
     .slice()
     .sort((a, b) => a.birth - b.birth || a.name.localeCompare(b.name))
     .map((p) => ({
@@ -205,15 +204,17 @@ function render() {
 
   /* hatch fills for textured categories */
   const defs = node('defs');
-  for (const g of state.data.groups) {
-    if (g.texture !== 'hatch') continue;
-    const pat = node('pattern', {
-      id: `hatch-${g.id}`, width: 5, height: 5,
-      patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)',
-    });
-    pat.append(node('rect', { width: 5, height: 5, fill: groupColour(P, g.id) }));
-    pat.append(node('rect', { width: 2, height: 5, fill: P.surface, opacity: 0.5 }));
-    defs.append(pat);
+  for (const d of (state.data.disciplines || [])) {
+    if (d.texture !== 'hatch') continue;
+    for (const g of state.data.groups) {
+      const pat = node('pattern', {
+        id: `hatch-${d.id}-${g.id}`, width: 5, height: 5,
+        patternUnits: 'userSpaceOnUse', patternTransform: `rotate(${d.angle || 45})`,
+      });
+      pat.append(node('rect', { width: 5, height: 5, fill: groupColour(P, g.id) }));
+      pat.append(node('rect', { width: 2, height: 5, fill: P.surface, opacity: 0.5 }));
+      defs.append(pat);
+    }
   }
   chart.append(defs);
 
@@ -332,9 +333,10 @@ function render() {
   people.forEach((p, i) => {
     const yTop = top + i * ROW_H + (ROW_H - BAR_H) / 2;
     const yMid = yTop + BAR_H / 2;
-    const gdef = groupDef(p.group);
+    const gdef = discDef(p.discipline);
     const colour = groupColour(P, p.group);
-    const barFill = gdef.texture === 'hatch' ? `url(#hatch-${p.group})` : colour;
+    const barFill = gdef.texture === 'hatch'
+      ? `url(#hatch-${p.discipline}-${p.group})` : colour;
     const g = node('g', p.faded ? { class: 'dim' } : {});
 
     g.append(node('text', {
@@ -350,7 +352,7 @@ function render() {
       rx: BAR_R, ry: BAR_R, fill: barFill, class: 'bar',
     });
     const age = p.death - p.birth;
-    const groupLabel = (state.data.groups.find((gr) => gr.id === p.group) || {}).label || '';
+    const groupLabel = `${groupDef(p.group).label || ''} ${(discDef(p.discipline).label || '').replace(/s$/, '').toLowerCase()}`.trim();
     const worksHtml = p.works.map((w) =>
       `<li>${esc(w.title)} <em>(${w.year}${w.posthumous ? ', posth.' : ''})</em></li>`).join('');
     attachTip(bar, `<div class="tt-name">${esc(p.name)}</div>` +
@@ -378,11 +380,14 @@ function render() {
     if (state.showWorks) {
       for (const w of p.works) {
         const inside = w.year >= p.birth && w.year <= p.death && !w.posthumous;
-        const cx = x(w.year), r = gdef.marker === 'diamond' ? 4.4 : 3.6;
-        const shape = gdef.marker === 'diamond'
+        const cx = x(w.year);
+        const m = gdef.marker || 'circle';
+        const r = m === 'circle' ? 3.6 : m === 'diamond' ? 4.4 : 3.3;
+        const dot = m === 'diamond'
           ? node('path', { d: `M${cx} ${yMid - r}L${cx + r} ${yMid}L${cx} ${yMid + r}L${cx - r} ${yMid}Z` })
-          : node('circle', { cx, cy: yMid, r });
-        const dot = shape;
+          : m === 'square'
+            ? node('rect', { x: cx - r, y: yMid - r, width: r * 2, height: r * 2 })
+            : node('circle', { cx, cy: yMid, r });
         for (const [k, v] of Object.entries({
           fill: P.surface, stroke: inside ? 'none' : colour,
           'stroke-width': inside ? 0 : 1.6, style: 'cursor:pointer',
@@ -412,7 +417,7 @@ function renderTable() {
   body.replaceChildren();
   for (const p of visiblePeople()) {
     const tr = document.createElement('tr');
-    const label = (state.data.groups.find((g) => g.id === p.group) || {}).label || '';
+    const label = `${groupDef(p.group).label || ''} ${(discDef(p.discipline).label || '').replace(/s$/, '').toLowerCase()}`.trim();
     tr.innerHTML = `<td>${esc(p.name)}</td><td class="num">${p.birth}–${p.death}</td><td class="num">${p.death - p.birth}</td>` +
       `<td>${esc(label)}</td><td>${p.works.map((w) => `${esc(w.title)} (${w.year})`).join('; ')}</td>`;
     body.append(tr);
@@ -507,40 +512,50 @@ async function exportPNG() {
 }
 
 /* ---------- controls ---------- */
-function buildFilters() {
-  const box = el('filters');
+function chipRow(boxId, defs, set, textured) {
+  const box = el(boxId);
   box.replaceChildren();
-  for (const g of state.data.groups) {
+  for (const g of defs) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'btn-sm';
     b.setAttribute('aria-pressed', 'true');
-    const hatch = g.texture === 'hatch'
-      ? 'background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.62) 0 1.5px,transparent 1.5px 3.5px);'
-      : '';
-    b.innerHTML = `<span class="swatch" style="background-color:var(--series-${g.colour || g.id});${hatch}"></span>` +
-      esc(g.short || g.label);
+    let mark;
+    if (textured) {
+      const angle = g.angle || 45;
+      mark = g.texture === 'hatch'
+        ? `<span class="swatch" style="background-color:var(--muted);background-image:repeating-linear-gradient(${angle}deg,rgba(255,255,255,.7) 0 1.5px,transparent 1.5px 3.5px)"></span>`
+        : '<span class="swatch" style="background-color:var(--muted)"></span>';
+    } else {
+      mark = `<span class="swatch" style="background-color:var(--series-${g.id})"></span>`;
+    }
+    b.innerHTML = mark + esc(g.short || g.label);
     b.title = g.label;
     b.addEventListener('click', () => {
       const on = b.getAttribute('aria-pressed') === 'true';
       b.setAttribute('aria-pressed', String(!on));
-      on ? state.groups.delete(g.id) : state.groups.add(g.id);
+      on ? set.delete(g.id) : set.add(g.id);
       refresh();
     });
     box.append(b);
   }
 }
 
+function buildFilters() {
+  chipRow('filters', state.data.groups, state.groups, false);
+  chipRow('discFilters', state.data.disciplines || [], state.disciplines, true);
+}
+
 /* The masthead stamp, in the almanac's own form */
 function renderStamp() {
   const people = state.data.people;
   const counts = {};
-  for (const p of people) counts[p.group] = (counts[p.group] || 0) + 1;
-  const rows = state.data.groups
-    .filter((g) => counts[g.id])
-    .map((g) => [g.label, counts[g.id]]);
+  for (const p of people) counts[p.discipline] = (counts[p.discipline] || 0) + 1;
+  const rows = (state.data.disciplines || [])
+    .filter((d) => counts[d.id])
+    .map((d) => [d.label, counts[d.id]]);
   rows.push(['Works listed', people.reduce((n, p) => n + p.works.length, 0)]);
-  rows.push(['Span', `${Math.min(...people.map((p) => p.birth))}–${Math.max(...people.map((p) => p.death))}`]);
+  rows.push(['Span', `${Math.min(...people.map((p) => p.birth))}\u2013${Math.max(...people.map((p) => p.death))}`]);
   el('stamp').innerHTML = rows
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
 }
@@ -607,6 +622,7 @@ async function boot() {
   }
   state.data = data;
   state.groups = new Set(data.groups.map((g) => g.id));
+  state.disciplines = new Set((data.disciplines || []).map((d) => d.id));
   el('title').textContent = data.title;
   el('subtitle').textContent = data.subtitle || '';
   if (data.home && data.home.url) {

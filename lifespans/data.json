@@ -1,6 +1,6 @@
 {
   "title": "Literary Lifespans",
-  "subtitle": "Writers and composers of the long nineteenth century, side by side",
+  "subtitle": "Writers, composers and painters of the long nineteenth century, side by side",
   "home": {
     "label": "The Slow Read Almanac",
     "url": "/"
@@ -17,17 +17,33 @@
       "short": "British"
     },
     {
-      "id": "european",
-      "label": "Other European",
-      "short": "European"
+      "id": "elsewhere",
+      "label": "Elsewhere",
+      "short": "Elsewhere"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "writer",
+      "label": "Writers",
+      "short": "Writers",
+      "marker": "circle"
     },
     {
       "id": "composer",
-      "label": "Russian composers",
+      "label": "Composers",
       "short": "Composers",
-      "colour": "russian",
       "texture": "hatch",
+      "angle": 45,
       "marker": "diamond"
+    },
+    {
+      "id": "painter",
+      "label": "Painters",
+      "short": "Painters",
+      "texture": "hatch",
+      "angle": 135,
+      "marker": "square"
     }
   ],
   "ribbons": [
@@ -300,8 +316,113 @@
   ],
   "people": [
     {
+      "name": "Johann Sebastian Bach",
+      "group": "elsewhere",
+      "discipline": "composer",
+      "birth": 1685,
+      "death": 1750,
+      "works": [
+        {
+          "title": "Brandenburg Concertos",
+          "year": 1721
+        },
+        {
+          "title": "St Matthew Passion",
+          "year": 1727
+        },
+        {
+          "title": "Goldberg Variations",
+          "year": 1741
+        }
+      ]
+    },
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "group": "elsewhere",
+      "discipline": "composer",
+      "birth": 1756,
+      "death": 1791,
+      "works": [
+        {
+          "title": "The Marriage of Figaro",
+          "year": 1786
+        },
+        {
+          "title": "Don Giovanni",
+          "year": 1787
+        },
+        {
+          "title": "Requiem",
+          "year": 1792,
+          "posthumous": true
+        }
+      ]
+    },
+    {
+      "name": "William Blake",
+      "group": "british",
+      "discipline": "painter",
+      "birth": 1757,
+      "death": 1827,
+      "note": "Poet and engraver as much as painter",
+      "works": [
+        {
+          "title": "Songs of Innocence",
+          "year": 1789
+        },
+        {
+          "title": "The Ancient of Days",
+          "year": 1794
+        },
+        {
+          "title": "Jerusalem",
+          "year": 1820
+        }
+      ]
+    },
+    {
+      "name": "Ludwig van Beethoven",
+      "group": "elsewhere",
+      "discipline": "composer",
+      "birth": 1770,
+      "death": 1827,
+      "note": "Tolstoy took The Kreutzer Sonata from his 1803 violin sonata",
+      "works": [
+        {
+          "title": "Symphony No. 3, Eroica",
+          "year": 1805
+        },
+        {
+          "title": "Symphony No. 5",
+          "year": 1808
+        },
+        {
+          "title": "Symphony No. 9",
+          "year": 1824
+        }
+      ]
+    },
+    {
+      "name": "Caspar David Friedrich",
+      "group": "elsewhere",
+      "discipline": "painter",
+      "birth": 1774,
+      "death": 1840,
+      "works": [
+        {
+          "title": "The Monk by the Sea",
+          "year": 1810
+        },
+        {
+          "title": "Wanderer above the Sea of Fog",
+          "year": 1818
+        }
+      ]
+    },
+    {
       "name": "Jane Austen",
       "group": "british",
+      "discipline": "writer",
       "birth": 1775,
       "death": 1817,
       "works": [
@@ -327,6 +448,7 @@
     {
       "name": "Alexander Pushkin",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1799,
       "death": 1837,
       "works": [
@@ -350,8 +472,26 @@
       ]
     },
     {
+      "name": "Mikhail Glinka",
+      "group": "russian",
+      "discipline": "composer",
+      "birth": 1804,
+      "death": 1857,
+      "works": [
+        {
+          "title": "A Life for the Tsar",
+          "year": 1836
+        },
+        {
+          "title": "Ruslan and Lyudmila",
+          "year": 1842
+        }
+      ]
+    },
+    {
       "name": "Nikolai Gogol",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1809,
       "death": 1852,
       "works": [
@@ -376,6 +516,7 @@
     {
       "name": "Charles Dickens",
       "group": "british",
+      "discipline": "writer",
       "birth": 1812,
       "death": 1870,
       "works": [
@@ -400,6 +541,7 @@
     {
       "name": "Ivan Goncharov",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1812,
       "death": 1891,
       "works": [
@@ -414,8 +556,30 @@
       ]
     },
     {
+      "name": "Richard Wagner",
+      "group": "elsewhere",
+      "discipline": "composer",
+      "birth": 1813,
+      "death": 1883,
+      "works": [
+        {
+          "title": "Tristan und Isolde",
+          "year": 1865
+        },
+        {
+          "title": "Der Ring des Nibelungen",
+          "year": 1876
+        },
+        {
+          "title": "Parsifal",
+          "year": 1882
+        }
+      ]
+    },
+    {
       "name": "Mikhail Lermontov",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1814,
       "death": 1841,
       "works": [
@@ -428,6 +592,7 @@
     {
       "name": "Charlotte Brontë",
       "group": "british",
+      "discipline": "writer",
       "birth": 1816,
       "death": 1855,
       "works": [
@@ -442,8 +607,22 @@
       ]
     },
     {
+      "name": "Ivan Aivazovsky",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1817,
+      "death": 1900,
+      "works": [
+        {
+          "title": "The Ninth Wave",
+          "year": 1850
+        }
+      ]
+    },
+    {
       "name": "Emily Brontë",
       "group": "british",
+      "discipline": "writer",
       "birth": 1818,
       "death": 1848,
       "works": [
@@ -456,6 +635,7 @@
     {
       "name": "Ivan Turgenev",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1818,
       "death": 1883,
       "works": [
@@ -472,6 +652,7 @@
     {
       "name": "George Eliot",
       "group": "british",
+      "discipline": "writer",
       "birth": 1819,
       "death": 1880,
       "works": [
@@ -492,6 +673,7 @@
     {
       "name": "Anne Brontë",
       "group": "british",
+      "discipline": "writer",
       "birth": 1820,
       "death": 1849,
       "works": [
@@ -508,6 +690,7 @@
     {
       "name": "Fyodor Dostoevsky",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1821,
       "death": 1881,
       "works": [
@@ -539,7 +722,8 @@
     },
     {
       "name": "Gustave Flaubert",
-      "group": "european",
+      "group": "elsewhere",
+      "discipline": "writer",
       "birth": 1821,
       "death": 1880,
       "works": [
@@ -556,6 +740,7 @@
     {
       "name": "Lev Tolstoy",
       "group": "russian",
+      "discipline": "writer",
       "birth": 1828,
       "death": 1910,
       "works": [
@@ -582,137 +767,9 @@
       ]
     },
     {
-      "name": "Thomas Hardy",
-      "group": "british",
-      "birth": 1840,
-      "death": 1928,
-      "works": [
-        {
-          "title": "Far from the Madding Crowd",
-          "year": 1874
-        },
-        {
-          "title": "Tess of the d'Urbervilles",
-          "year": 1891
-        },
-        {
-          "title": "Jude the Obscure",
-          "year": 1895
-        }
-      ]
-    },
-    {
-      "name": "Friedrich Nietzsche",
-      "group": "european",
-      "birth": 1844,
-      "death": 1900,
-      "works": [
-        {
-          "title": "The Birth of Tragedy",
-          "year": 1872
-        },
-        {
-          "title": "Thus Spoke Zarathustra",
-          "year": 1883
-        },
-        {
-          "title": "Beyond Good and Evil",
-          "year": 1886
-        }
-      ]
-    },
-    {
-      "name": "Anton Chekhov",
-      "group": "russian",
-      "birth": 1860,
-      "death": 1904,
-      "works": [
-        {
-          "title": "The Seagull",
-          "year": 1896
-        },
-        {
-          "title": "Uncle Vanya",
-          "year": 1898
-        },
-        {
-          "title": "Three Sisters",
-          "year": 1901
-        },
-        {
-          "title": "The Cherry Orchard",
-          "year": 1904
-        }
-      ]
-    },
-    {
-      "name": "Maxim Gorky",
-      "group": "russian",
-      "birth": 1868,
-      "death": 1936,
-      "works": [
-        {
-          "title": "The Lower Depths",
-          "year": 1902
-        },
-        {
-          "title": "Mother",
-          "year": 1906
-        }
-      ]
-    },
-    {
-      "name": "Leonid Andreyev",
-      "group": "russian",
-      "birth": 1871,
-      "death": 1919,
-      "works": [
-        {
-          "title": "The Red Laugh",
-          "year": 1904
-        },
-        {
-          "title": "The Seven Who Were Hanged",
-          "year": 1908
-        }
-      ]
-    },
-    {
-      "name": "Mikhail Bulgakov",
-      "group": "russian",
-      "birth": 1891,
-      "death": 1940,
-      "works": [
-        {
-          "title": "The White Guard",
-          "year": 1925
-        },
-        {
-          "title": "The Master and Margarita",
-          "year": 1967,
-          "posthumous": true
-        }
-      ]
-    },
-    {
-      "name": "Mikhail Glinka",
-      "group": "composer",
-      "birth": 1804,
-      "death": 1857,
-      "works": [
-        {
-          "title": "A Life for the Tsar",
-          "year": 1836
-        },
-        {
-          "title": "Ruslan and Lyudmila",
-          "year": 1842
-        }
-      ]
-    },
-    {
       "name": "Alexander Borodin",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1833,
       "death": 1887,
       "works": [
@@ -728,8 +785,27 @@
       ]
     },
     {
+      "name": "Ivan Kramskoy",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1837,
+      "death": 1887,
+      "note": "His Unknown Woman is often read as Anna Karenina",
+      "works": [
+        {
+          "title": "Christ in the Wilderness",
+          "year": 1872
+        },
+        {
+          "title": "Portrait of an Unknown Woman",
+          "year": 1883
+        }
+      ]
+    },
+    {
       "name": "Modest Mussorgsky",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1839,
       "death": 1881,
       "works": [
@@ -749,7 +825,8 @@
     },
     {
       "name": "Pyotr Tchaikovsky",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1840,
       "death": 1893,
       "works": [
@@ -772,8 +849,73 @@
       ]
     },
     {
+      "name": "Thomas Hardy",
+      "group": "british",
+      "discipline": "writer",
+      "birth": 1840,
+      "death": 1928,
+      "works": [
+        {
+          "title": "Far from the Madding Crowd",
+          "year": 1874
+        },
+        {
+          "title": "Tess of the d'Urbervilles",
+          "year": 1891
+        },
+        {
+          "title": "Jude the Obscure",
+          "year": 1895
+        }
+      ]
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "group": "elsewhere",
+      "discipline": "writer",
+      "birth": 1844,
+      "death": 1900,
+      "works": [
+        {
+          "title": "The Birth of Tragedy",
+          "year": 1872
+        },
+        {
+          "title": "Thus Spoke Zarathustra",
+          "year": 1883
+        },
+        {
+          "title": "Beyond Good and Evil",
+          "year": 1886
+        }
+      ]
+    },
+    {
+      "name": "Ilya Repin",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1844,
+      "death": 1930,
+      "note": "Painted Tolstoy and Mussorgsky from life",
+      "works": [
+        {
+          "title": "Barge Haulers on the Volga",
+          "year": 1873
+        },
+        {
+          "title": "Ivan the Terrible and His Son",
+          "year": 1885
+        },
+        {
+          "title": "Portrait of Leo Tolstoy",
+          "year": 1887
+        }
+      ]
+    },
+    {
       "name": "Nikolai Rimsky-Korsakov",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1844,
       "death": 1908,
       "works": [
@@ -793,8 +935,172 @@
       ]
     },
     {
+      "name": "Vasily Surikov",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1848,
+      "death": 1916,
+      "works": [
+        {
+          "title": "The Morning of the Streltsy Execution",
+          "year": 1881
+        },
+        {
+          "title": "Boyarynya Morozova",
+          "year": 1887
+        }
+      ]
+    },
+    {
+      "name": "Mikhail Vrubel",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1856,
+      "death": 1910,
+      "works": [
+        {
+          "title": "Demon Seated",
+          "year": 1890
+        },
+        {
+          "title": "The Swan Princess",
+          "year": 1900
+        }
+      ]
+    },
+    {
+      "name": "Anton Chekhov",
+      "group": "russian",
+      "discipline": "writer",
+      "birth": 1860,
+      "death": 1904,
+      "works": [
+        {
+          "title": "The Seagull",
+          "year": 1896
+        },
+        {
+          "title": "Uncle Vanya",
+          "year": 1898
+        },
+        {
+          "title": "Three Sisters",
+          "year": 1901
+        },
+        {
+          "title": "The Cherry Orchard",
+          "year": 1904
+        }
+      ]
+    },
+    {
+      "name": "Isaac Levitan",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1860,
+      "death": 1900,
+      "note": "Chekhov's close friend; they quarrelled over The Grasshopper",
+      "works": [
+        {
+          "title": "Vladimirka",
+          "year": 1892
+        },
+        {
+          "title": "Above Eternal Peace",
+          "year": 1894
+        }
+      ]
+    },
+    {
+      "name": "Edvard Munch",
+      "group": "elsewhere",
+      "discipline": "painter",
+      "birth": 1863,
+      "death": 1944,
+      "works": [
+        {
+          "title": "The Scream",
+          "year": 1893
+        },
+        {
+          "title": "Madonna",
+          "year": 1894
+        }
+      ]
+    },
+    {
+      "name": "Valentin Serov",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1865,
+      "death": 1911,
+      "works": [
+        {
+          "title": "Girl with Peaches",
+          "year": 1887
+        },
+        {
+          "title": "Portrait of Chekhov",
+          "year": 1903
+        }
+      ]
+    },
+    {
+      "name": "Wassily Kandinsky",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1866,
+      "death": 1944,
+      "note": "Left Russia in 1921; died a French citizen",
+      "works": [
+        {
+          "title": "On the Spiritual in Art",
+          "year": 1911
+        },
+        {
+          "title": "Composition VII",
+          "year": 1913
+        }
+      ]
+    },
+    {
+      "name": "Maxim Gorky",
+      "group": "russian",
+      "discipline": "writer",
+      "birth": 1868,
+      "death": 1936,
+      "works": [
+        {
+          "title": "The Lower Depths",
+          "year": 1902
+        },
+        {
+          "title": "Mother",
+          "year": 1906
+        }
+      ]
+    },
+    {
+      "name": "Leonid Andreyev",
+      "group": "russian",
+      "discipline": "writer",
+      "birth": 1871,
+      "death": 1919,
+      "works": [
+        {
+          "title": "The Red Laugh",
+          "year": 1904
+        },
+        {
+          "title": "The Seven Who Were Hanged",
+          "year": 1908
+        }
+      ]
+    },
+    {
       "name": "Alexander Scriabin",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1872,
       "death": 1915,
       "works": [
@@ -810,7 +1116,8 @@
     },
     {
       "name": "Sergei Rachmaninoff",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1873,
       "death": 1943,
       "works": [
@@ -829,8 +1136,22 @@
       ]
     },
     {
+      "name": "Kazimir Malevich",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1878,
+      "death": 1935,
+      "works": [
+        {
+          "title": "Black Square",
+          "year": 1915
+        }
+      ]
+    },
+    {
       "name": "Igor Stravinsky",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1882,
       "death": 1971,
       "works": [
@@ -849,8 +1170,45 @@
       ]
     },
     {
+      "name": "Marc Chagall",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1887,
+      "death": 1985,
+      "note": "Born in Vitebsk; left for France in 1923",
+      "works": [
+        {
+          "title": "I and the Village",
+          "year": 1911
+        },
+        {
+          "title": "The Birthday",
+          "year": 1915
+        }
+      ]
+    },
+    {
+      "name": "Mikhail Bulgakov",
+      "group": "russian",
+      "discipline": "writer",
+      "birth": 1891,
+      "death": 1940,
+      "works": [
+        {
+          "title": "The White Guard",
+          "year": 1925
+        },
+        {
+          "title": "The Master and Margarita",
+          "year": 1967,
+          "posthumous": true
+        }
+      ]
+    },
+    {
       "name": "Sergei Prokofiev",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1891,
       "death": 1953,
       "works": [
@@ -869,8 +1227,28 @@
       ]
     },
     {
+      "name": "Mark Rothko",
+      "group": "elsewhere",
+      "discipline": "painter",
+      "birth": 1903,
+      "death": 1970,
+      "note": "Born Markus Rotkovich in Dvinsk, in the Russian Empire; American from the age of ten",
+      "works": [
+        {
+          "title": "No. 61, Rust and Blue",
+          "year": 1953
+        },
+        {
+          "title": "Rothko Chapel",
+          "year": 1971,
+          "posthumous": true
+        }
+      ]
+    },
+    {
       "name": "Dmitri Shostakovich",
-      "group": "composer",
+      "group": "russian",
+      "discipline": "composer",
       "birth": 1906,
       "death": 1975,
       "works": [
