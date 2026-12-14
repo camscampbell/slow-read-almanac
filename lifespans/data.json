@@ -870,6 +870,32 @@
       ]
     },
     {
+      "name": "Vasily Vereshchagin",
+      "group": "russian",
+      "discipline": "painter",
+      "birth": 1842,
+      "death": 1904,
+      "note": "Killed at Port Arthur when the Petropavlovsk struck a mine, weeks before Chekhov died",
+      "works": [
+        {
+          "title": "The Apotheosis of War",
+          "year": 1871
+        },
+        {
+          "title": "The Doors of Timur",
+          "year": 1872
+        },
+        {
+          "title": "The Defeated. Requiem",
+          "year": 1879
+        },
+        {
+          "title": "Napoleon in Russia",
+          "year": 1900
+        }
+      ]
+    },
+    {
       "name": "Friedrich Nietzsche",
       "group": "elsewhere",
       "discipline": "writer",
