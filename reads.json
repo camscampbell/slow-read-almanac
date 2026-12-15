@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -799,6 +799,23 @@
       "cadence": "One artist a month, with three posts on Thursdays and an art chat",
       "access": "mixed",
       "notes": "A slow look rather than a read. Jan Cocteau's Orphée, Feb Rothko, Mar Chagall, Apr Magritte, May Pissarro, Jun Kokoschka, Jul Van Gogh (with his letters), Aug Cézanne, Sep Blake, Oct Fuseli, Nov Sickert, Dec Patinir with a Limbourg Advent. The first post each month is free; paid subscribers join the art chat."
+    },
+    {
+      "id": "essay-a-month-ct",
+      "title": "An Essay a Month",
+      "author": "Simone Weil, Anne Carson, Susan Sontag, Montaigne, bell hooks, Gloria Anzaldúa and others",
+      "lang": "English",
+      "translation": "",
+      "series": "An Essay a Month in 2027",
+      "host": "Rebecca",
+      "publication": "Common Threads",
+      "url": "https://rebeccaisabel.substack.com/p/an-essay-a-month-in-2027",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "freq": "other",
+      "cadence": "One essay a month, with two posts a month",
+      "access": "mixed",
+      "notes": "A choose-your-own-adventure reading project for readers, writers and independent researchers: essays by great thinkers from the 16th to the 21st century, following the threads of attention, education and the reduction of the self."
     },
     {
       "id": "rhys-novels-anoto",
