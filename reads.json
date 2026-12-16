@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -884,6 +884,23 @@
       "cadence": "Two tales a month",
       "access": "free",
       "notes": "Emm will also walk the Canterbury pilgrims' route and write about it alongside the read."
+    },
+    {
+      "id": "gentian-hill-egbc",
+      "title": "Gentian Hill",
+      "author": "Elizabeth Goudge",
+      "lang": "English",
+      "translation": "",
+      "series": "Goudge Readalong 2027",
+      "host": "Julie Witmer",
+      "publication": "Elizabeth Goudge Book Club",
+      "url": "https://elizabethgoudgebookclub.substack.com/p/getting-ready-for-january-48c",
+      "start": "2027-01-05",
+      "end": "2027-01-28",
+      "freq": "weekly",
+      "cadence": "Five chapters a week",
+      "access": "mixed",
+      "notes": "Set during the Napoleonic Wars, from the Battle of Trafalgar to a cosy farm kitchen in Devon. One of the most requested books in eight years of Goudge readalongs."
     },
     {
       "id": "wolf-hall-fat",
