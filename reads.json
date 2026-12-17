@@ -1039,6 +1039,23 @@
       "notes": "History meets literature: learning about the period and place through the novel. Discussions run on bookclubs.com and Zoom, with posts on Substack."
     },
     {
+      "id": "my-brilliant-friend-sr",
+      "title": "My Brilliant Friend",
+      "author": "Elena Ferrante",
+      "lang": "Italian",
+      "translation": "Ann Goldstein",
+      "series": "Slow Read",
+      "host": "Laura Tremaine & Sarah Stewart Holland",
+      "publication": "Slow Read",
+      "url": "https://slowread.substack.com/p/my-brilliant-friend-reading-schedule",
+      "start": "2027-01-20",
+      "end": "2027-05-02",
+      "freq": "weekly",
+      "cadence": "A new episode each Wednesday covering the week's section, with an off week on 31 March",
+      "access": "mixed",
+      "notes": "Free this season. Paid members get the monthly Zoom book club, the full archive and regular Side Quests. Earlier seasons covered The Stand and Outlander."
+    },
+    {
       "id": "beethoven-sonatas-bb",
       "title": "The 32 Piano Sonatas",
       "author": "Ludwig van Beethoven",
