@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -835,6 +835,23 @@
       "notes": "All five novels, beginning with Quartet in January, along with Rhys's life and related themes."
     },
     {
+      "lang": "English",
+      "translation": "",
+      "series": "The Big Read 2027",
+      "host": "Jeremy Anderberg",
+      "publication": "The Big Read",
+      "url": "https://thebigread.substack.com/p/make-2027-your-best-reading-year",
+      "freq": "weekly",
+      "cadence": "50 to 70 pages a week, with a recap every Sunday",
+      "access": "paid",
+      "notes": "One book every two months. The book list is public; the schedule, weekly recaps and discussions are for paid subscribers.",
+      "id": "catch-22-tbr",
+      "title": "Catch-22",
+      "author": "Joseph Heller",
+      "start": "2027-01-03",
+      "end": "2027-02-28"
+    },
+    {
       "id": "eye-in-the-door-fat",
       "title": "The Eye in the Door",
       "author": "Pat Barker",
@@ -1192,6 +1209,23 @@
       "notes": ""
     },
     {
+      "lang": "English",
+      "translation": "",
+      "series": "The Big Read 2027",
+      "host": "Jeremy Anderberg",
+      "publication": "The Big Read",
+      "url": "https://thebigread.substack.com/p/make-2027-your-best-reading-year",
+      "freq": "weekly",
+      "cadence": "50 to 70 pages a week, with a recap every Sunday",
+      "access": "paid",
+      "notes": "One book every two months. The book list is public; the schedule, weekly recaps and discussions are for paid subscribers.",
+      "id": "song-of-the-lark-tbr",
+      "title": "The Song of the Lark",
+      "author": "Willa Cather",
+      "start": "2027-03-01",
+      "end": "2027-04-30"
+    },
+    {
       "translation": "",
       "series": "La portée de nos choix",
       "host": "Andréanne",
@@ -1258,6 +1292,23 @@
       "cadence": "Weekly Thursday discussions for paid subscribers; a monthly discussion open to everyone",
       "notes": "",
       "access": "mixed"
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "series": "The Big Read 2027",
+      "host": "Jeremy Anderberg",
+      "publication": "The Big Read",
+      "url": "https://thebigread.substack.com/p/make-2027-your-best-reading-year",
+      "freq": "weekly",
+      "cadence": "50 to 70 pages a week, with a recap every Sunday",
+      "access": "paid",
+      "notes": "One book every two months. The book list is public; the schedule, weekly recaps and discussions are for paid subscribers.",
+      "id": "grapes-of-wrath-tbr",
+      "title": "The Grapes of Wrath",
+      "author": "John Steinbeck",
+      "start": "2027-05-01",
+      "end": "2027-06-30"
     },
     {
       "id": "bring-up-the-bodies-fat",
@@ -1379,6 +1430,23 @@
       "notes": "Part of a slow-looking series on one artist a month: July 2027 is Van Gogh. Penguin Classics edition."
     },
     {
+      "lang": "English",
+      "translation": "",
+      "series": "The Big Read 2027",
+      "host": "Jeremy Anderberg",
+      "publication": "The Big Read",
+      "url": "https://thebigread.substack.com/p/make-2027-your-best-reading-year",
+      "freq": "weekly",
+      "cadence": "50 to 70 pages a week, with a recap every Sunday",
+      "access": "paid",
+      "notes": "One book every two months. The book list is public; the schedule, weekly recaps and discussions are for paid subscribers.",
+      "id": "the-dispossessed-tbr",
+      "title": "The Dispossessed",
+      "author": "Ursula K. Le Guin",
+      "start": "2027-07-01",
+      "end": "2027-08-31"
+    },
+    {
       "id": "mirror-and-the-light-fat",
       "title": "The Mirror and the Light",
       "author": "Hilary Mantel",
@@ -1411,6 +1479,23 @@
       "cadence": "Weekly Thursday discussions for paid subscribers; a monthly discussion open to everyone",
       "notes": "",
       "access": "mixed"
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "series": "The Big Read 2027",
+      "host": "Jeremy Anderberg",
+      "publication": "The Big Read",
+      "url": "https://thebigread.substack.com/p/make-2027-your-best-reading-year",
+      "freq": "weekly",
+      "cadence": "50 to 70 pages a week, with a recap every Sunday",
+      "access": "paid",
+      "notes": "One book every two months. The book list is public; the schedule, weekly recaps and discussions are for paid subscribers.",
+      "id": "walden-tbr",
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "start": "2027-09-01",
+      "end": "2027-10-31"
     },
     {
       "id": "ulysses-fat",
@@ -1462,6 +1547,23 @@
       "cadence": "Weekly Thursday discussions for paid subscribers; a monthly discussion open to everyone",
       "notes": "",
       "access": "mixed"
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "series": "The Big Read 2027",
+      "host": "Jeremy Anderberg",
+      "publication": "The Big Read",
+      "url": "https://thebigread.substack.com/p/make-2027-your-best-reading-year",
+      "freq": "weekly",
+      "cadence": "50 to 70 pages a week, with a recap every Sunday",
+      "access": "paid",
+      "notes": "One book every two months. The book list is public; the schedule, weekly recaps and discussions are for paid subscribers.",
+      "id": "tenant-wildfell-hall-tbr",
+      "title": "The Tenant of Wildfell Hall",
+      "author": "Anne Brontë",
+      "start": "2027-11-01",
+      "end": "2027-12-31"
     },
     {
       "id": "miss-macintosh-ri",
