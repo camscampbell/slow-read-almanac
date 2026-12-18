@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -816,6 +816,40 @@
       "cadence": "One essay a month, with two posts a month",
       "access": "mixed",
       "notes": "A choose-your-own-adventure reading project for readers, writers and independent researchers: essays by great thinkers from the 16th to the 21st century, following the threads of attention, education and the reduction of the self."
+    },
+    {
+      "translation": "",
+      "host": "Sam Granger",
+      "publication": "Armchair Notes",
+      "url": "https://armchairnotes.substack.com/p/armchair-notes-2027-the-year-of-creativity",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "freq": "monthly",
+      "id": "proust-post-an",
+      "title": "In Search of Lost Time",
+      "author": "Marcel Proust",
+      "lang": "French",
+      "series": "The Proust Post",
+      "cadence": "Roughly one volume every two months, with monthly letters",
+      "access": "mixed",
+      "notes": "Letters that try to channel Proust's way of writing and seeing, rather than chapter summaries. Readers are invited to write their own letters back."
+    },
+    {
+      "translation": "",
+      "host": "Sam Granger",
+      "publication": "Armchair Notes",
+      "url": "https://armchairnotes.substack.com/p/armchair-notes-2027-the-year-of-creativity",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "freq": "monthly",
+      "id": "armchair-way-an",
+      "title": "The Artist's Way",
+      "author": "Julia Cameron",
+      "lang": "English",
+      "series": "The Armchair Way",
+      "cadence": "One chapter a month",
+      "access": "paid",
+      "notes": "Cameron's twelve-week course stretched over twelve months, with gentler versions of the morning pages and artist dates, plus Sam's own exercises."
     },
     {
       "id": "rhys-novels-anoto",
