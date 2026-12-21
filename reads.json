@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -663,6 +663,23 @@
       "cadence": "One version of the story each week",
       "access": "paid",
       "notes": ""
+    },
+    {
+      "id": "theogony-thyrathen",
+      "title": "Theogony",
+      "author": "Hesiod",
+      "lang": "Ancient Greek",
+      "translation": "Apostolos N. Athanassakis",
+      "series": "A Year with the Gods",
+      "host": "Sasha Chaitow",
+      "publication": "Thyrathen: Greek Myth and Magic",
+      "url": "https://substack.com/home/post/p-229998307",
+      "start": "2026-12-20",
+      "end": "2027-12-19",
+      "freq": "monthly",
+      "cadence": "A section a month, with a recorded lecture and a study companion",
+      "access": "paid",
+      "notes": "Each month includes activities and private chat support with Dr Chaitow."
     },
     {
       "id": "war-and-peace-daily-fat",
