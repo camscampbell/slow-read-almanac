@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -1343,6 +1343,23 @@
       "cadence": "7 weeks",
       "notes": "The first post is free to everyone; after that it needs a paid subscription (£5 a month or £50 a year, with 20% off group annual subscriptions). Includes a podcast version of each post.",
       "access": "paid"
+    },
+    {
+      "id": "kokoro-bto",
+      "title": "Kokoro",
+      "author": "Natsume Sōseki",
+      "lang": "Japanese",
+      "translation": "Meredith McKinney",
+      "series": "",
+      "host": "Kaz Yasuda",
+      "publication": "Beside the Original",
+      "url": "https://besidetheoriginal.substack.com",
+      "start": "2027-04-20",
+      "end": "2027-08-03",
+      "freq": "weekly",
+      "cadence": "One letter a week, covering about seven short parts",
+      "access": "paid",
+      "notes": "Each letter looks at what the Japanese says that the English can't. The first two letters are free. Content note: the novel deals with suicide."
     },
     {
       "id": "guermantes-way-rtc",
