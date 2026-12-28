@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -867,6 +867,23 @@
       "cadence": "One chapter a month",
       "access": "paid",
       "notes": "Cameron's twelve-week course stretched over twelve months, with gentler versions of the morning pages and artist dates, plus Sam's own exercises."
+    },
+    {
+      "id": "neapolitan-novels-mby-2027",
+      "title": "The Neapolitan Novels",
+      "author": "Elena Ferrante",
+      "lang": "Italian",
+      "translation": "Ann Goldstein",
+      "series": "My Brilliant Year",
+      "host": "Nora",
+      "publication": "My Brilliant Year",
+      "url": "https://mybrilliantyear.substack.com/p/2027-reading-schedule",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "freq": "weekly",
+      "cadence": "One or two chapters a day, all year",
+      "access": "free",
+      "notes": "The second year of My Brilliant Year: much of last year's material returns, with something new added each week."
     },
     {
       "id": "rhys-novels-anoto",
