@@ -886,6 +886,23 @@
       "notes": "The second year of My Brilliant Year: much of last year's material returns, with something new added each week."
     },
     {
+      "id": "rule-of-benedict-tul",
+      "title": "The Rule of St Benedict",
+      "author": "Benedict of Nursia",
+      "lang": "Latin",
+      "translation": "Leonard J. Doyle (free online), or any translation",
+      "series": "A Rule for the Unheroic Life",
+      "host": "Andrew Adams",
+      "publication": "The Unheroic Life",
+      "url": "https://theunheroiclife.substack.com/",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "freq": "daily",
+      "cadence": "A few minutes a day, following the old monastic calendar, which goes through the whole Rule three times a year",
+      "access": "mixed",
+      "notes": "Andrew is reading it for the first time too, so beginners are welcome. The calendar is free; paid members get a Sunday letter with audio and a group chat."
+    },
+    {
       "id": "rhys-novels-anoto",
       "title": "The Novels of Jean Rhys",
       "author": "Jean Rhys",
