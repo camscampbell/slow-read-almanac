@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -665,6 +665,23 @@
       "notes": ""
     },
     {
+      "id": "divine-comedy-gi",
+      "title": "The Divine Comedy",
+      "author": "Dante Alighieri",
+      "lang": "Italian",
+      "translation": "Allen Mandelbaum",
+      "series": "",
+      "host": "Vashik Armenikus",
+      "publication": "Genius & Ink",
+      "url": "https://armenikus.substack.com/p/join-the-2027-dantes-the-divine-comedy",
+      "start": "2026-12-10",
+      "end": "2027-12-23",
+      "freq": "weekly",
+      "cadence": "Weekly through the year",
+      "access": "mixed",
+      "notes": ""
+    },
+    {
       "id": "theogony-thyrathen",
       "title": "Theogony",
       "author": "Hesiod",
@@ -1003,6 +1020,23 @@
       "cadence": "Five chapters a week",
       "access": "mixed",
       "notes": "Set during the Napoleonic Wars, from the Battle of Trafalgar to a cosy farm kitchen in Devon. One of the most requested books in eight years of Goudge readalongs."
+    },
+    {
+      "id": "aeneid-anceps",
+      "title": "The Aeneid",
+      "author": "Virgil",
+      "lang": "Latin",
+      "translation": "Sarah Ruden",
+      "series": "Aeneid-in-a-Year",
+      "host": "Ancient Language Institute",
+      "publication": "Anceps",
+      "url": "https://anceps.substack.com/p/introducing-aeneid-slow-read-book-club-2027",
+      "start": "2027-01-05",
+      "end": "2027-12-07",
+      "freq": "monthly",
+      "cadence": "One book a month",
+      "access": "mixed",
+      "notes": ""
     },
     {
       "id": "wolf-hall-fat",
