@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -250,7 +250,7 @@
       "publication": "The Reader & the Writer",
       "url": "https://thereaderandthewriter.substack.com/p/welcome-to-harry-potter",
       "start": "2026-10-02",
-      "end": "2027-05-21",
+      "end": "2027-08-27",
       "freq": "monthly",
       "cadence": "Four to six weeks per book, following the school year",
       "access": "mixed",
@@ -1005,6 +1005,23 @@
       "notes": "Emm will also walk the Canterbury pilgrims' route and write about it alongside the read."
     },
     {
+      "id": "peoples-tragedy-acotm",
+      "title": "A People's Tragedy",
+      "author": "Orlando Figes",
+      "lang": "English",
+      "translation": "",
+      "series": "The Russian Revolution Study",
+      "host": "Maggie Desbaillets",
+      "publication": "A Country of the Mind",
+      "url": "https://maggiedesbaillets.substack.com/p/readers-of-the-world-unite-an-invitation",
+      "start": "2027-01-04",
+      "end": "2027-05-03",
+      "freq": "weekly",
+      "cadence": "One chapter a week, one part a month",
+      "access": "paid",
+      "notes": "A study of the Russian Revolution through Figes's history, with optional supplementary material."
+    },
+    {
       "id": "gentian-hill-egbc",
       "title": "Gentian Hill",
       "author": "Elizabeth Goudge",
@@ -1037,6 +1054,23 @@
       "cadence": "One book a month",
       "access": "mixed",
       "notes": ""
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "sword-in-the-stone-rw",
+      "title": "The Sword in the Stone",
+      "author": "T. H. White",
+      "series": "The Once and Future King",
+      "start": "2027-01-05",
+      "end": "2027-01-19",
+      "cadence": "A podcast episode every Tuesday for 3 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members."
     },
     {
       "id": "wolf-hall-fat",
@@ -1192,6 +1226,23 @@
       "notes": "Free this season. Paid members get the monthly Zoom book club, the full archive and regular Side Quests. Earlier seasons covered The Stand and Outlander."
     },
     {
+      "id": "i-robot-fmb",
+      "title": "I, Robot",
+      "author": "Isaac Asimov",
+      "lang": "English",
+      "translation": "",
+      "series": "",
+      "host": "Peter C. Meilaender",
+      "publication": "From My Bookshelf",
+      "url": "https://frommybookshelf.substack.com/p/remarks-from-a-panel-on-ai-a-sale",
+      "start": "2027-01-21",
+      "end": "2027-03-18",
+      "freq": "weekly",
+      "cadence": "One story a week",
+      "access": "free",
+      "notes": "A return to Asimov's three laws of robotics, to see what light they shed on today's questions about artificial intelligence."
+    },
+    {
       "id": "beethoven-sonatas-bb",
       "title": "The 32 Piano Sonatas",
       "author": "Ludwig van Beethoven",
@@ -1207,6 +1258,23 @@
       "cadence": "One sonata a week: a video performance plus essays on the sonata and Beethoven's times",
       "access": "mixed",
       "notes": "A slow listen rather than a read. No music background needed."
+    },
+    {
+      "id": "barnaby-rudge-qrb",
+      "title": "Barnaby Rudge",
+      "author": "Charles Dickens",
+      "lang": "English",
+      "translation": "",
+      "series": "The Saunter 2027",
+      "host": "Quiet Reflection Books",
+      "publication": "Quiet Reflection Books",
+      "url": "https://quietreflectionbook.substack.com/p/the-saunter-2027-reading-and-discussions",
+      "start": "2027-01-23",
+      "end": "2027-09-18",
+      "freq": "weekly",
+      "cadence": "Three chapters a week, discussed in the comments on Saturdays",
+      "access": "free",
+      "notes": "A slower pace over holidays, to give everyone a chance to catch up."
     },
     {
       "id": "iliad-rr",
@@ -1258,6 +1326,23 @@
       "cadence": "About 70 pages a week, with two posts a week",
       "access": "free",
       "notes": "James Elkins joins readers for a live Zoom each month to talk about the book and answer questions."
+    },
+    {
+      "lang": "Russian",
+      "translation": "Richard Pevear and Larissa Volokhonsky",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "crime-punishment-rw",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "series": "",
+      "start": "2027-02-02",
+      "end": "2027-03-30",
+      "cadence": "A podcast episode every Tuesday for 9 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members."
     },
     {
       "id": "pedro-paramo-rtc",
@@ -1396,6 +1481,23 @@
       "notes": "A French-language book club, read in French, with historical and cultural context, artistic pairings and discussion. Second of three novels."
     },
     {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "queen-air-darkness-rw",
+      "title": "The Queen of Air and Darkness",
+      "author": "T. H. White",
+      "series": "The Once and Future King",
+      "start": "2027-04-06",
+      "end": "2027-04-13",
+      "cadence": "A podcast episode every Tuesday for 2 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members."
+    },
+    {
       "id": "country-girls-rtc",
       "title": "The Country Girls",
       "author": "Edna O'Brien",
@@ -1445,6 +1547,23 @@
       "cadence": "One letter a week, covering about seven short parts",
       "access": "paid",
       "notes": "Each letter looks at what the Japanese says that the English can't. The first two letters are free. Content note: the novel deals with suicide."
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "northanger-abbey-rw",
+      "title": "Northanger Abbey",
+      "author": "Jane Austen",
+      "series": "",
+      "start": "2027-04-27",
+      "end": "2027-05-18",
+      "cadence": "A podcast episode every Tuesday for 4 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members."
     },
     {
       "id": "guermantes-way-rtc",
@@ -1532,6 +1651,23 @@
       "notes": "A detailed close textual analysis of content, themes, style and structure. Not for the casual reader."
     },
     {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "king-lear-rw",
+      "title": "King Lear",
+      "author": "William Shakespeare",
+      "series": "",
+      "start": "2027-06-01",
+      "end": "2027-06-29",
+      "cadence": "A podcast episode every Tuesday for 5 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
+    },
+    {
       "id": "portrait-fat",
       "title": "A Portrait of the Artist as a Young Man",
       "author": "James Joyce",
@@ -1617,6 +1753,23 @@
       "end": "2027-08-31"
     },
     {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "to-the-lighthouse-rw",
+      "title": "To the Lighthouse",
+      "author": "Virginia Woolf",
+      "series": "",
+      "start": "2027-07-13",
+      "end": "2027-07-27",
+      "cadence": "A podcast episode every Tuesday for 3 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
+    },
+    {
       "id": "mirror-and-the-light-fat",
       "title": "The Mirror and the Light",
       "author": "Hilary Mantel",
@@ -1632,6 +1785,23 @@
       "cadence": "23 weeks",
       "notes": "The first post is free to everyone; after that it needs a paid subscription (£5 a month or £50 a year, with 20% off group annual subscriptions). Includes a podcast version of each post.",
       "access": "paid"
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "ill-made-knight-rw",
+      "title": "The Ill-Made Knight",
+      "author": "T. H. White",
+      "series": "The Once and Future King",
+      "start": "2027-08-17",
+      "end": "2027-08-31",
+      "cadence": "A podcast episode every Tuesday for 3 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
     },
     {
       "id": "the-captive-rtc",
@@ -1685,6 +1855,23 @@
       "access": "paid"
     },
     {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "age-of-innocence-rw",
+      "title": "The Age of Innocence",
+      "author": "Edith Wharton",
+      "series": "",
+      "start": "2027-09-07",
+      "end": "2027-10-05",
+      "cadence": "A podcast episode every Tuesday for 5 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
+    },
+    {
       "id": "sweet-cheat-gone-rtc",
       "title": "The Sweet Cheat Gone (The Fugitive)",
       "author": "Marcel Proust",
@@ -1700,6 +1887,23 @@
       "cadence": "Weekly Thursday discussions for paid subscribers; a monthly discussion open to everyone",
       "notes": "",
       "access": "mixed"
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "candle-in-the-wind-rw",
+      "title": "The Candle in the Wind",
+      "author": "T. H. White",
+      "series": "The Once and Future King",
+      "start": "2027-10-19",
+      "end": "2027-10-26",
+      "cadence": "A podcast episode every Tuesday for 2 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
     },
     {
       "id": "time-regained-rtc",
@@ -1734,6 +1938,40 @@
       "author": "Anne Brontë",
       "start": "2027-11-01",
       "end": "2027-12-31"
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "brighton-rock-rw",
+      "title": "Brighton Rock",
+      "author": "Graham Greene",
+      "series": "",
+      "start": "2027-11-09",
+      "end": "2027-11-30",
+      "cadence": "A podcast episode every Tuesday for 4 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Shari Dragovich & Rhea Forney",
+      "publication": "The Reader & the Writer",
+      "url": "https://thereaderandthewriter.substack.com/p/2027-books",
+      "freq": "weekly",
+      "access": "mixed",
+      "id": "nathan-coulter-rw",
+      "title": "Nathan Coulter and Remembering",
+      "author": "Wendell Berry",
+      "series": "",
+      "start": "2027-12-07",
+      "end": "2027-12-21",
+      "cadence": "A podcast episode every Tuesday for 3 weeks",
+      "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
     },
     {
       "id": "miss-macintosh-ri",
