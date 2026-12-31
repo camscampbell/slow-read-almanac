@@ -1141,6 +1141,23 @@
       "notes": "Six letters for the things winter makes heavier: lost time, restlessness, money fears, wanting to run away, grief, and waiting for life to begin. Each comes as a short reading in plain modern English, with a small practice and a question. Join at any week."
     },
     {
+      "id": "elizabeth-strout-iaatw",
+      "title": "A Year of Reading Elizabeth Strout",
+      "author": "Elizabeth Strout",
+      "lang": "English",
+      "translation": "",
+      "series": "",
+      "host": "Claire Holden",
+      "publication": "It's All About the Words",
+      "url": "https://claireholden.substack.com/p/2027-a-year-of-reading-elizabeth",
+      "start": "2027-01-06",
+      "end": "2027-12-19",
+      "freq": "monthly",
+      "cadence": "An introductory month, then one book a month, February to December, in publication order",
+      "access": "mixed",
+      "notes": "Her whole back catalogue, read at your own pace, with an opening post and a deep dive each month plus bonus posts."
+    },
+    {
       "id": "gogol-tales-ccr",
       "title": "Gogol's Collected Tales",
       "author": "Nikolai Gogol",
