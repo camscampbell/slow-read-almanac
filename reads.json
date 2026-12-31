@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -517,7 +517,7 @@
       "author": "Marcel Proust",
       "lang": "French",
       "translation": "",
-      "series": "",
+      "series": "In Search of Lost Time",
       "host": "Rebecca",
       "publication": "Common Threads",
       "url": "https://rebeccaisabel.substack.com/p/read-proust-with-us",
@@ -1362,6 +1362,23 @@
       "notes": ""
     },
     {
+      "id": "budding-grove-ct",
+      "title": "Within a Budding Grove",
+      "author": "Marcel Proust",
+      "lang": "French",
+      "translation": "",
+      "series": "In Search of Lost Time",
+      "host": "Rebecca",
+      "publication": "Common Threads",
+      "url": "https://rebeccaisabel.substack.com/p/slow-read-within-a-budding-grove",
+      "start": "2027-02-05",
+      "end": "2027-04-23",
+      "freq": "weekly",
+      "cadence": "An analysis and deep dive with a podcast episode every Friday",
+      "access": "mixed",
+      "notes": ""
+    },
+    {
       "id": "a-fine-balance-bhbc",
       "title": "A Fine Balance",
       "author": "Rohinton Mistry",
@@ -1394,6 +1411,23 @@
       "cadence": "A biographical introduction, then two more posts",
       "access": "paid",
       "notes": "Post dates may occasionally change."
+    },
+    {
+      "lang": "Chinese",
+      "translation": "Darryl Sterk",
+      "host": "Quiet Reflection Books",
+      "publication": "Quiet Reflection Books",
+      "access": "free",
+      "id": "compound-eyes-qrb",
+      "title": "The Man with the Compound Eyes",
+      "author": "Wu Ming-Yi",
+      "series": "The Stroll 2027",
+      "url": "https://quietreflectionbook.substack.com/p/the-stroll-2027-reading-and-discussions",
+      "start": "2027-02-13",
+      "end": "2027-04-17",
+      "freq": "fortnightly",
+      "cadence": "One section at a time, discussed in the comments",
+      "notes": ""
     },
     {
       "id": "ghost-road-fat",
@@ -1617,6 +1651,23 @@
       "access": "paid"
     },
     {
+      "lang": "Japanese",
+      "translation": "Sam Bett and David Boyd",
+      "host": "Quiet Reflection Books",
+      "publication": "Quiet Reflection Books",
+      "access": "free",
+      "id": "breasts-and-eggs-qrb",
+      "title": "Breasts and Eggs",
+      "author": "Mieko Kawakami",
+      "series": "The Stroll 2027",
+      "url": "https://quietreflectionbook.substack.com/p/the-stroll-2027-reading-and-discussions",
+      "start": "2027-05-08",
+      "end": "2027-07-17",
+      "freq": "fortnightly",
+      "cadence": "About three chapters a fortnight, discussed in the comments",
+      "notes": ""
+    },
+    {
       "id": "finnegans-wake-mj",
       "title": "Finnegans Wake",
       "author": "James Joyce",
@@ -1789,6 +1840,23 @@
     {
       "lang": "English",
       "translation": "",
+      "host": "Quiet Reflection Books",
+      "publication": "Quiet Reflection Books",
+      "access": "free",
+      "id": "prisoner-of-zenda-qrb",
+      "title": "The Prisoner of Zenda",
+      "author": "Anthony Hope",
+      "series": "The Stroll 2027",
+      "url": "https://quietreflectionbook.substack.com/p/the-stroll-2027-reading-and-discussions",
+      "start": "2027-07-31",
+      "end": "2027-10-23",
+      "freq": "fortnightly",
+      "cadence": "Three chapters a fortnight, slower over the summer holidays",
+      "notes": ""
+    },
+    {
+      "lang": "English",
+      "translation": "",
       "host": "Shari Dragovich & Rhea Forney",
       "publication": "The Reader & the Writer",
       "url": "https://thereaderandthewriter.substack.com/p/2027-books",
@@ -1891,6 +1959,23 @@
     {
       "lang": "English",
       "translation": "",
+      "host": "Quiet Reflection Books",
+      "publication": "Quiet Reflection Books",
+      "access": "free",
+      "id": "east-lynne-qrb",
+      "title": "East Lynne",
+      "author": "Ellen Wood",
+      "series": "The Saunter 2027",
+      "url": "https://quietreflectionbook.substack.com/p/the-saunter-2027-reading-and-discussions",
+      "start": "2027-10-02",
+      "end": "2028-03-04",
+      "freq": "weekly",
+      "cadence": "Three chapters a week, discussed in the comments on Saturdays",
+      "notes": ""
+    },
+    {
+      "lang": "English",
+      "translation": "",
       "host": "Shari Dragovich & Rhea Forney",
       "publication": "The Reader & the Writer",
       "url": "https://thereaderandthewriter.substack.com/p/2027-books",
@@ -1955,6 +2040,23 @@
       "end": "2027-11-30",
       "cadence": "A podcast episode every Tuesday for 4 weeks",
       "notes": "Free podcast episodes each Tuesday; outlines and Literary Field Guides for paid members. Dates may shift once their summer break is set."
+    },
+    {
+      "lang": "English",
+      "translation": "",
+      "host": "Quiet Reflection Books",
+      "publication": "Quiet Reflection Books",
+      "access": "free",
+      "id": "the-zorg-qrb",
+      "title": "The Zorg",
+      "author": "Siddharth Kara",
+      "series": "The Stroll 2027",
+      "url": "https://quietreflectionbook.substack.com/p/the-stroll-2027-reading-and-discussions",
+      "start": "2027-11-20",
+      "end": "2028-02-19",
+      "freq": "fortnightly",
+      "cadence": "Three to four chapters a fortnight, slower over Christmas",
+      "notes": ""
     },
     {
       "lang": "English",
