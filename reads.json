@@ -1243,6 +1243,23 @@
       "notes": "History meets literature: learning about the period and place through the novel. Discussions run on bookclubs.com and Zoom, with posts on Substack."
     },
     {
+      "id": "moonstone-als",
+      "title": "The Moonstone",
+      "author": "Wilkie Collins",
+      "lang": "English",
+      "translation": "",
+      "series": "",
+      "host": "Hannah Elizabeth",
+      "publication": "A Living Schoolroom",
+      "url": "https://alivingschoolroom.substack.com/p/who-wants-to-read-the-first-detective",
+      "start": "2027-01-15",
+      "end": "2027-08-26",
+      "freq": "weekly",
+      "cadence": "Following its original serialisation in Dickens's magazine",
+      "access": "paid",
+      "notes": "Often called the first detective novel in English."
+    },
+    {
       "id": "my-brilliant-friend-sr",
       "title": "My Brilliant Friend",
       "author": "Elena Ferrante",
