@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "reads": [
     {
       "id": "red-chamber-de",
@@ -918,6 +918,23 @@
       "cadence": "A few minutes a day, following the old monastic calendar, which goes through the whole Rule three times a year",
       "access": "mixed",
       "notes": "Andrew is reading it for the first time too, so beginners are welcome. The calendar is free; paid members get a Sunday letter with audio and a group chat."
+    },
+    {
+      "id": "circe-stacks",
+      "title": "Circe",
+      "author": "Madeline Miller",
+      "lang": "English",
+      "translation": "",
+      "series": "The Stacks Book Club",
+      "host": "Traci Thomas",
+      "publication": "Unstacked",
+      "url": "https://tracithomas.substack.com/p/the-stacks-book-club-january-2027",
+      "start": "2027-01-01",
+      "end": "2027-02-02",
+      "freq": "other",
+      "cadence": "Read through January: guest announced 6 Jan, book club episode 27 Jan, virtual meetup 2 Feb",
+      "access": "mixed",
+      "notes": "The Stacks podcast's January book club pick. The episodes are free; the virtual meetup is for members of The Stacks Pack on Patreon."
     },
     {
       "id": "rhys-novels-anoto",
